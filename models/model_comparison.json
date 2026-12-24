@@ -1,0 +1,553 @@
+{
+  "ocr": {
+    "dataset": "ocr",
+    "dataset_label": "OCR-extracted products, rule-based labels (SMALL dataset \u2014 honest low accuracy expected)",
+    "label_type": "rule_based_label",
+    "input_file": "F:\\FoodLabelAnalysisProject\\data\\processed\\ml_dataset.csv",
+    "rows": 20,
+    "train_rows": 15,
+    "test_rows": 5,
+    "features": [
+      "additive_count",
+      "energy_kj",
+      "energy_kcal",
+      "fat_g",
+      "saturated_fat_g",
+      "carbohydrates_g",
+      "sugars_g",
+      "fiber_g",
+      "protein_g",
+      "salt_g",
+      "sugar_to_carb_ratio",
+      "saturated_fat_ratio",
+      "fat_to_energy_ratio",
+      "protein_to_energy_ratio",
+      "salt_level_category",
+      "additive_presence"
+    ],
+    "grade_classes": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F"
+    ],
+    "grade_distribution": {
+      "A": 9,
+      "B": 6,
+      "C": 3,
+      "D": 1,
+      "F": 1
+    },
+    "smallest_class_count": 1,
+    "cv_splits": 0,
+    "best_model": "SVM",
+    "test_metrics": {
+      "accuracy": 0.6,
+      "precision_macro": 0.25,
+      "recall_macro": 0.3333,
+      "f1_macro": 0.2857,
+      "f1_weighted": 0.5143
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "model_comparison": {
+      "Logistic Regression": {
+        "accuracy": 0.4,
+        "precision_macro": 0.25,
+        "recall_macro": 0.3333,
+        "f1_macro": 0.2857,
+        "f1_weighted": 0.3429,
+        "cv_accuracy_mean": null,
+        "cv_accuracy_std": null,
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "Decision Tree": {
+        "accuracy": 0.4,
+        "precision_macro": 0.25,
+        "recall_macro": 0.1667,
+        "f1_macro": 0.2,
+        "f1_weighted": 0.48,
+        "cv_accuracy_mean": null,
+        "cv_accuracy_std": null,
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 0.4,
+        "precision_macro": 0.2222,
+        "recall_macro": 0.2222,
+        "f1_macro": 0.2222,
+        "f1_weighted": 0.4,
+        "cv_accuracy_mean": null,
+        "cv_accuracy_std": null,
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "SVM": {
+        "accuracy": 0.6,
+        "precision_macro": 0.25,
+        "recall_macro": 0.3333,
+        "f1_macro": 0.2857,
+        "f1_weighted": 0.5143,
+        "cv_accuracy_mean": null,
+        "cv_accuracy_std": null,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "saved_artifacts": false
+  },
+  "extended": {
+    "dataset": "extended",
+    "dataset_label": "OCR products + food_products_500 rule-labeled rows (PSEUDO-LABELS for the 500-row subset)",
+    "label_type": "pseudo_label_rule_based",
+    "input_file": "F:\\FoodLabelAnalysisProject\\data\\processed\\extended_ml_dataset.csv",
+    "rows": 520,
+    "train_rows": 390,
+    "test_rows": 130,
+    "features": [
+      "energy_kj",
+      "energy_kcal",
+      "fat_g",
+      "saturated_fat_g",
+      "carbohydrates_g",
+      "sugars_g",
+      "fiber_g",
+      "protein_g",
+      "salt_g",
+      "sodium_mg",
+      "additive_count",
+      "sugar_to_carb_ratio",
+      "saturated_fat_ratio",
+      "fat_to_energy_ratio",
+      "protein_to_energy_ratio",
+      "salt_level_category",
+      "additive_presence"
+    ],
+    "grade_classes": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F"
+    ],
+    "grade_distribution": {
+      "A": 171,
+      "B": 196,
+      "C": 83,
+      "D": 55,
+      "F": 15
+    },
+    "smallest_class_count": 15,
+    "cv_splits": 5,
+    "best_model": "Random Forest",
+    "test_metrics": {
+      "accuracy": 0.7538,
+      "precision_macro": 0.6555,
+      "recall_macro": 0.6711,
+      "f1_macro": 0.6584,
+      "f1_weighted": 0.7492
+    },
+    "confusion_matrix": [
+      [
+        39,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        14,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "model_comparison": {
+      "Logistic Regression": {
+        "accuracy": 0.6846,
+        "precision_macro": 0.5739,
+        "recall_macro": 0.6323,
+        "f1_macro": 0.5805,
+        "f1_weighted": 0.6844,
+        "cv_accuracy_mean": 0.6462,
+        "cv_accuracy_std": 0.031,
+        "confusion_matrix": [
+          [
+            38,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            33,
+            9,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            10,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            5,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            3
+          ]
+        ]
+      },
+      "Decision Tree": {
+        "accuracy": 0.6923,
+        "precision_macro": 0.6764,
+        "recall_macro": 0.6806,
+        "f1_macro": 0.6771,
+        "f1_weighted": 0.69,
+        "cv_accuracy_mean": 0.6692,
+        "cv_accuracy_std": 0.0274,
+        "confusion_matrix": [
+          [
+            35,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            32,
+            3,
+            4,
+            0
+          ],
+          [
+            0,
+            7,
+            11,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            3
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 0.7538,
+        "precision_macro": 0.6555,
+        "recall_macro": 0.6711,
+        "f1_macro": 0.6584,
+        "f1_weighted": 0.7492,
+        "cv_accuracy_mean": 0.7795,
+        "cv_accuracy_std": 0.0666,
+        "confusion_matrix": [
+          [
+            39,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            32,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            14,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1
+          ]
+        ]
+      },
+      "SVM": {
+        "accuracy": 0.6846,
+        "precision_macro": 0.5847,
+        "recall_macro": 0.567,
+        "f1_macro": 0.5723,
+        "f1_weighted": 0.6882,
+        "cv_accuracy_mean": 0.6692,
+        "cv_accuracy_std": 0.044,
+        "confusion_matrix": [
+          [
+            31,
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            38,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            12,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            7,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    "saved_artifacts": true
+  }
+}

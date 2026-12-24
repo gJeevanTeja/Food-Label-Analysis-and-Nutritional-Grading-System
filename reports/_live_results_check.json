@@ -1,0 +1,456 @@
+{
+  "server_log": "F:\\FoodLabelAnalysisProject\\reports\\_live_results_server.log",
+  "success": {
+    "image": "3229820100234_nutrition.jpg",
+    "http": 200,
+    "wall_s": 67.78,
+    "stages": [
+      [
+        0.0,
+        "received",
+        "Preparing image",
+        null,
+        null
+      ],
+      [
+        0.9,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        4.3,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        4.7,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        8.1,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        11.5,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        15.0,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        18.4,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        21.8,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        25.2,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        28.6,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        32.0,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        34.5,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        41.7,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        45.1,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        48.5,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        51.6,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        55.0,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        58.4,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        61.8,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        65.2,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        66.6,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        67.0,
+        "grading",
+        "Calculating grade",
+        null,
+        null
+      ]
+    ],
+    "nutrition_status": "success",
+    "coverage": "9/10",
+    "grade": "D",
+    "rule": null,
+    "score": 35,
+    "warnings": [
+      "This model was trained with rule-generated (pseudo) labels, so the prediction approximates the project's own grading rules rather than an external ground truth."
+    ]
+  },
+  "missing": {
+    "image": "3245550078964_nutrition.jpg",
+    "http": 200,
+    "wall_s": 106.62,
+    "stages": [
+      [
+        0.0,
+        "received",
+        "Preparing image",
+        null,
+        null
+      ],
+      [
+        3.4,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        4.2,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        7.6,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        11.0,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        14.4,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        17.8,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        21.2,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        24.6,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        25.6,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        41.3,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        44.2,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        47.6,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        50.7,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        54.1,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        57.1,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        60.5,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        63.5,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        66.9,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        69.9,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        73.3,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        76.3,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        79.7,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        83.1,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        86.5,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        89.9,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        91.0,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        94.4,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        97.8,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        100.9,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ],
+      [
+        104.3,
+        "poll-error",
+        "timed out",
+        null,
+        null
+      ],
+      [
+        106.2,
+        "reading_label",
+        "Reading nutrition label",
+        null,
+        null
+      ]
+    ],
+    "nutrition_status": "partial",
+    "coverage": "1/10",
+    "grade": "C",
+    "warnings": [
+      "Only 1 nutrition value(s) were read — too few for a meaningful ML prediction.",
+      "Only part of the nutrition table could be read — coverage 1/10.",
+      "No reliable ingredient list was detected on this label."
+    ]
+  },
+  "terminal_status": {
+    "detail": "",
+    "elapsed_s": 174.4,
+    "history": [
+      {
+        "at": 1792736718.554415,
+        "seconds": 0.0,
+        "stage": "received"
+      },
+      {
+        "at": 1792736718.7346148,
+        "seconds": 0.18,
+        "stage": "reading_label"
+      },
+      {
+        "at": 1792736785.1382852,
+        "seconds": 66.404,
+        "stage": "extracting"
+      },
+      {
+        "at": 1792736785.1542492,
+        "seconds": 0.016,
+        "stage": "grading"
+      },
+      {
+        "at": 1792736786.2319908,
+        "seconds": 1.078,
+        "stage": "done"
+      }
+    ],
+    "label": "Finishing up",
+    "request_id": "livsuccess00000001",
+    "stage": "done",
+    "status": "success",
+    "success": true,
+    "updated_ago_s": 106.72
+  },
+  "unknown_status_error": "HTTP Error 404: NOT FOUND"
+}

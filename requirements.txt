@@ -1,0 +1,39 @@
+# FoodSense AI — direct dependencies
+#
+# Install (CPU-only, tested on Windows 11 / Python 3.11+):
+#     python -m pip install -r requirements.txt
+#
+# PaddleOCR needs its own deep-learning backend; if the paddlepaddle line
+# below fails on your platform, install it first with the command from
+# https://www.paddlepaddle.org.cn/install/quick (CPU wheel) and then rerun
+# the command above.
+#
+# Exact versions used for the reported results are recorded in
+# requirements-lock.txt (generated with `pip freeze`).
+
+# --- Web layer ---
+flask>=3.0
+werkzeug>=3.0
+python-dotenv>=1.0
+
+# --- Data & machine learning ---
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+joblib>=1.3
+# XGBoost — third candidate model (src/ml/train_xgboost.py); optional at
+# runtime: the Flask service falls back to the Random Forest when the
+# xgboost package or its artifact is absent.
+xgboost>=2.0
+
+# --- Computer vision & OCR ---
+opencv-python>=4.9
+pillow>=10.0
+paddleocr>=2.7
+paddlepaddle>=3.0
+
+# --- Dataset download script (src/data/create_food_dataset.py) ---
+requests>=2.31
+
+# --- Tests ---
+pytest>=8.0

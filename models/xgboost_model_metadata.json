@@ -1,0 +1,420 @@
+{
+  "model_name": "XGBoost",
+  "model_artifact": "food_grade_xgboost_pipeline.joblib",
+  "dataset": "extended",
+  "dataset_label": "OCR products + food_products_500 rule-labeled rows (PSEUDO-LABELS for the 500-row subset)",
+  "input_file": "F:\\FoodLabelAnalysisProject\\data\\processed\\extended_ml_dataset.csv",
+  "label_type": "pseudo_label_rule_based",
+  "label_description": "Target 'grade' is produced by this project's rule-based grader. It is NOT external ground truth and NOT Nutri-Score.",
+  "total_rows": 520,
+  "train_rows": 390,
+  "test_rows": 130,
+  "features": [
+    "energy_kj",
+    "energy_kcal",
+    "fat_g",
+    "saturated_fat_g",
+    "carbohydrates_g",
+    "sugars_g",
+    "fiber_g",
+    "protein_g",
+    "salt_g",
+    "sodium_mg",
+    "additive_count",
+    "sugar_to_carb_ratio",
+    "saturated_fat_ratio",
+    "fat_to_energy_ratio",
+    "protein_to_energy_ratio",
+    "salt_level_category",
+    "additive_presence"
+  ],
+  "grade_classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F"
+  ],
+  "xgboost_config": {
+    "estimator": "XGBClassifier (hist gradient boosting)",
+    "class_imbalance_handling": "inverse-frequency sample weights computed from the labels of each individual fit call (train folds only; scale_pos_weight is binary-only). Rare grades were NOT removed.",
+    "pipeline": [
+      "SimpleImputer(strategy='median')",
+      "ImbalancedAwareXGBClassifier(random_state=42, n_jobs=1)"
+    ],
+    "max_depth": 3,
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "random_state": 42,
+    "tuning": {
+      "performed": true,
+      "reason": "Stratified cross-validation was feasible; parameters selected on the TRAIN split only (test set untouched).",
+      "grid": {
+        "classifier__max_depth": [
+          3,
+          6
+        ],
+        "classifier__n_estimators": [
+          100,
+          300
+        ],
+        "classifier__learning_rate": [
+          0.05,
+          0.1
+        ]
+      },
+      "scoring": "balanced_accuracy",
+      "cv_folds": 5,
+      "best_params": {
+        "classifier__learning_rate": 0.1,
+        "classifier__max_depth": 3,
+        "classifier__n_estimators": 300
+      },
+      "best_cv_score": 0.7193,
+      "cv_results_summary": [
+        {
+          "params": {
+            "classifier__learning_rate": 0.05,
+            "classifier__max_depth": 3,
+            "classifier__n_estimators": 100
+          },
+          "mean_test_score": 0.6649,
+          "std_test_score": 0.0862,
+          "rank": 8
+        },
+        {
+          "params": {
+            "classifier__learning_rate": 0.05,
+            "classifier__max_depth": 3,
+            "classifier__n_estimators": 300
+          },
+          "mean_test_score": 0.705,
+          "std_test_score": 0.0881,
+          "rank": 2
+        },
+        {
+          "params": {
+            "classifier__learning_rate": 0.05,
+            "classifier__max_depth": 6,
+            "classifier__n_estimators": 100
+          },
+          "mean_test_score": 0.6753,
+          "std_test_score": 0.1138,
+          "rank": 7
+        },
+        {
+          "params": {
+            "classifier__learning_rate": 0.05,
+            "classifier__max_depth": 6,
+            "classifier__n_estimators": 300
+          },
+          "mean_test_score": 0.6947,
+          "std_test_score": 0.1077,
+          "rank": 6
+        },
+        {
+          "params": {
+            "classifier__learning_rate": 0.1,
+            "classifier__max_depth": 3,
+            "classifier__n_estimators": 100
+          },
+          "mean_test_score": 0.7018,
+          "std_test_score": 0.0906,
+          "rank": 3
+        },
+        {
+          "params": {
+            "classifier__learning_rate": 0.1,
+            "classifier__max_depth": 3,
+            "classifier__n_estimators": 300
+          },
+          "mean_test_score": 0.7193,
+          "std_test_score": 0.0875,
+          "rank": 1
+        },
+        {
+          "params": {
+            "classifier__learning_rate": 0.1,
+            "classifier__max_depth": 6,
+            "classifier__n_estimators": 100
+          },
+          "mean_test_score": 0.698,
+          "std_test_score": 0.1005,
+          "rank": 4
+        },
+        {
+          "params": {
+            "classifier__learning_rate": 0.1,
+            "classifier__max_depth": 6,
+            "classifier__n_estimators": 300
+          },
+          "mean_test_score": 0.6979,
+          "std_test_score": 0.0917,
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.7846,
+    "balanced_accuracy": 0.7163,
+    "precision_macro": 0.7477,
+    "recall_macro": 0.7163,
+    "f1_macro": 0.7296,
+    "f1_weighted": 0.7842,
+    "per_class": [
+      {
+        "grade": "A",
+        "precision": 0.9024,
+        "recall": 0.881,
+        "f1": 0.8916,
+        "support": 42
+      },
+      {
+        "grade": "B",
+        "precision": 0.7647,
+        "recall": 0.7959,
+        "f1": 0.78,
+        "support": 49
+      },
+      {
+        "grade": "C",
+        "precision": 0.619,
+        "recall": 0.619,
+        "f1": 0.619,
+        "support": 21
+      },
+      {
+        "grade": "D",
+        "precision": 0.7857,
+        "recall": 0.7857,
+        "f1": 0.7857,
+        "support": 14
+      },
+      {
+        "grade": "F",
+        "precision": 0.6667,
+        "recall": 0.5,
+        "f1": 0.5714,
+        "support": 4
+      }
+    ],
+    "classes_absent_from_test": [],
+    "confusion_matrix": [
+      [
+        37,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        39,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        13,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        11,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    ],
+    "n_test_samples": 130
+  },
+  "rf_reference_metrics_on_same_split": {
+    "accuracy": 0.7538,
+    "balanced_accuracy": 0.6711,
+    "precision_macro": 0.6555,
+    "recall_macro": 0.6711,
+    "f1_macro": 0.6584,
+    "f1_weighted": 0.7492,
+    "per_class": [
+      {
+        "grade": "A",
+        "precision": 0.8298,
+        "recall": 0.9286,
+        "f1": 0.8764,
+        "support": 42
+      },
+      {
+        "grade": "B",
+        "precision": 0.8,
+        "recall": 0.6531,
+        "f1": 0.7191,
+        "support": 49
+      },
+      {
+        "grade": "C",
+        "precision": 0.6087,
+        "recall": 0.6667,
+        "f1": 0.6364,
+        "support": 21
+      },
+      {
+        "grade": "D",
+        "precision": 0.7059,
+        "recall": 0.8571,
+        "f1": 0.7742,
+        "support": 14
+      },
+      {
+        "grade": "F",
+        "precision": 0.3333,
+        "recall": 0.25,
+        "f1": 0.2857,
+        "support": 4
+      }
+    ],
+    "classes_absent_from_test": [],
+    "confusion_matrix": [
+      [
+        39,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        14,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "n_test_samples": 130
+  },
+  "svm_reference_metrics_on_same_split": {
+    "accuracy": 0.7077,
+    "balanced_accuracy": 0.6112,
+    "precision_macro": 0.6577,
+    "recall_macro": 0.6112,
+    "f1_macro": 0.625,
+    "f1_weighted": 0.7065,
+    "per_class": [
+      {
+        "grade": "A",
+        "precision": 0.8205,
+        "recall": 0.7619,
+        "f1": 0.7901,
+        "support": 42
+      },
+      {
+        "grade": "B",
+        "precision": 0.6923,
+        "recall": 0.7347,
+        "f1": 0.7129,
+        "support": 49
+      },
+      {
+        "grade": "C",
+        "precision": 0.5833,
+        "recall": 0.6667,
+        "f1": 0.6222,
+        "support": 21
+      },
+      {
+        "grade": "D",
+        "precision": 0.6923,
+        "recall": 0.6429,
+        "f1": 0.6667,
+        "support": 14
+      },
+      {
+        "grade": "F",
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333,
+        "support": 4
+      }
+    ],
+    "classes_absent_from_test": [],
+    "confusion_matrix": [
+      [
+        32,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        36,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        14,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "n_test_samples": 130
+  },
+  "probability_note": "Probabilities are the softmax outputs of the gradient-boosting objective (multi:softprob) \u2014 real class probabilities of the model, but NOT calibrated reliability estimates. Treat confidence as indicative only.",
+  "limitations": [
+    "Dataset size: 520 rows (train 390, test 130).",
+    "Labels are rule-based (a surrogate target), not external ground truth.",
+    "Class imbalance: smallest class has 15 sample(s); rare grades were kept and handled with per-fit inverse-frequency sample weights.",
+    "Accuracy means 'agreement with the project rule grader on held-out rows', not real-world nutritional correctness.",
+    "Hyper-parameter selection relies on CV over a small grid and is fragile on this data size; the hold-out test split is reported separately.",
+    "Probabilities are uncalibrated softmax outputs.",
+    "ML predictions are supplementary to the deterministic rule-based grade."
+  ]
+}

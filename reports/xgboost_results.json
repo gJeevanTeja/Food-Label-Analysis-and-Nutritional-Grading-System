@@ -1,0 +1,967 @@
+{
+  "generated_by": "python -m src.ml.train_xgboost",
+  "random_state": 42,
+  "test_size": 0.25,
+  "primary_dataset": "extended",
+  "experiments": {
+    "ocr": {
+      "dataset": "ocr",
+      "input_file": "F:\\FoodLabelAnalysisProject\\data\\processed\\ml_dataset.csv",
+      "dataset_label": "OCR-extracted products (20 rows), rule-based labels — SMALL, heavily imbalanced dataset",
+      "label_type": "rule_based_label",
+      "rows": 20,
+      "train_rows": 15,
+      "test_rows": 5,
+      "features": [
+        "additive_count",
+        "energy_kj",
+        "energy_kcal",
+        "fat_g",
+        "saturated_fat_g",
+        "carbohydrates_g",
+        "sugars_g",
+        "fiber_g",
+        "protein_g",
+        "salt_g",
+        "sugar_to_carb_ratio",
+        "saturated_fat_ratio",
+        "fat_to_energy_ratio",
+        "protein_to_energy_ratio",
+        "salt_level_category",
+        "additive_presence"
+      ],
+      "grade_classes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "grade_distribution": {
+        "A": 9,
+        "B": 6,
+        "C": 3,
+        "D": 1,
+        "F": 1
+      },
+      "min_class_count": 1,
+      "min_train_class_count": 1,
+      "singleton_classes": [
+        "D",
+        "F"
+      ],
+      "stratified_split": false,
+      "cv_splits": 0,
+      "cv_notes": [
+        "Cross-validation skipped: a class has a single example, so no stratified fold structure exists that gives every class a presence in every fold. Any CV number on this split would be meaningless and is therefore not reported."
+      ],
+      "xgboost_config": {
+        "estimator": "XGBClassifier (hist gradient boosting)",
+        "class_imbalance_handling": "inverse-frequency sample weights computed from the labels of each individual fit call (train folds only; scale_pos_weight is binary-only). Rare grades were NOT removed.",
+        "pipeline": [
+          "SimpleImputer(strategy='median')",
+          "ImbalancedAwareXGBClassifier(random_state=42, n_jobs=1)"
+        ],
+        "max_depth": 3,
+        "n_estimators": 200,
+        "learning_rate": 0.1,
+        "random_state": 42,
+        "tuning": {
+          "performed": false,
+          "reason": "Not feasible: the training split contains a class with only 1 sample(s), so stratified cross-validation for hyper-parameter selection cannot be performed without a fold lacking that class. A conservative default configuration is used instead (max_depth=3, n_estimators=200, learning_rate=0.1 — shallow trees chosen to limit overfitting on tiny data).",
+          "grid": {
+            "classifier__max_depth": [
+              3,
+              6
+            ],
+            "classifier__n_estimators": [
+              100,
+              300
+            ],
+            "classifier__learning_rate": [
+              0.05,
+              0.1
+            ]
+          },
+          "scoring": "balanced_accuracy",
+          "cv_folds": 0,
+          "best_params": {
+            "classifier__max_depth": 3,
+            "classifier__n_estimators": 200,
+            "classifier__learning_rate": 0.1
+          },
+          "best_cv_score": null
+        }
+      },
+      "rf_config": {
+        "pipeline": [
+          "SimpleImputer(strategy='median')",
+          "RandomForestClassifier(n_estimators=200, max_depth=8, class_weight='balanced', random_state=42)"
+        ]
+      },
+      "svm_config": {
+        "kernel": "rbf",
+        "class_weight": "balanced",
+        "pipeline": [
+          "SimpleImputer(strategy='median')",
+          "StandardScaler()",
+          "CalibratedClassifierCV(SVC, ensemble=False)"
+        ],
+        "C": 1.0,
+        "gamma": "scale",
+        "tuning": {
+          "performed": false,
+          "reason": "Not feasible: the training split contains a class with only 1 sample(s), so stratified cross-validation for hyper-parameter selection cannot be performed without a fold lacking that class. A conservative default configuration is used instead (C=1.0, gamma='scale' — the scikit-learn defaults).",
+          "grid": {
+            "classifier__estimator__C": [
+              0.1,
+              1.0,
+              10.0
+            ],
+            "classifier__estimator__gamma": [
+              "scale",
+              0.1
+            ]
+          },
+          "scoring": "balanced_accuracy",
+          "cv_folds": 0,
+          "best_params": {
+            "classifier__estimator__C": 1.0,
+            "classifier__estimator__gamma": "scale"
+          },
+          "best_cv_score": null
+        }
+      },
+      "xgboost_test_metrics": {
+        "accuracy": 0.4,
+        "balanced_accuracy": 0.3333,
+        "precision_macro": 0.1667,
+        "recall_macro": 0.1667,
+        "f1_macro": 0.1667,
+        "f1_weighted": 0.4,
+        "per_class": [
+          {
+            "grade": "A",
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "support": 3
+          },
+          {
+            "grade": "B",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "grade": "C",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          {
+            "grade": "D",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "grade": "F",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        ],
+        "classes_absent_from_test": [
+          "B",
+          "D",
+          "F"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           A       0.67      0.67      0.67         3\n           B       0.00      0.00      0.00         0\n           C       0.00      0.00      0.00         2\n           D       0.00      0.00      0.00         0\n           F       0.00      0.00      0.00         0\n\n    accuracy                           0.40         5\n   macro avg       0.13      0.13      0.13         5\nweighted avg       0.40      0.40      0.40         5\n",
+        "n_test_samples": 5
+      },
+      "rf_test_metrics": {
+        "accuracy": 0.4,
+        "balanced_accuracy": 0.3333,
+        "precision_macro": 0.2222,
+        "recall_macro": 0.2222,
+        "f1_macro": 0.2222,
+        "f1_weighted": 0.4,
+        "per_class": [
+          {
+            "grade": "A",
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "support": 3
+          },
+          {
+            "grade": "B",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "grade": "C",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          {
+            "grade": "D",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "grade": "F",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        ],
+        "classes_absent_from_test": [
+          "B",
+          "D",
+          "F"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           A       0.67      0.67      0.67         3\n           B       0.00      0.00      0.00         0\n           C       0.00      0.00      0.00         2\n           D       0.00      0.00      0.00         0\n           F       0.00      0.00      0.00         0\n\n    accuracy                           0.40         5\n   macro avg       0.13      0.13      0.13         5\nweighted avg       0.40      0.40      0.40         5\n",
+        "n_test_samples": 5
+      },
+      "svm_test_metrics": {
+        "accuracy": 0.6,
+        "balanced_accuracy": 0.5,
+        "precision_macro": 0.25,
+        "recall_macro": 0.3333,
+        "f1_macro": 0.2857,
+        "f1_weighted": 0.5143,
+        "per_class": [
+          {
+            "grade": "A",
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571,
+            "support": 3
+          },
+          {
+            "grade": "B",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "grade": "C",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          {
+            "grade": "D",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "grade": "F",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        ],
+        "classes_absent_from_test": [
+          "B",
+          "D",
+          "F"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           A       0.75      1.00      0.86         3\n           B       0.00      0.00      0.00         0\n           C       0.00      0.00      0.00         2\n           D       0.00      0.00      0.00         0\n           F       0.00      0.00      0.00         0\n\n    accuracy                           0.60         5\n   macro avg       0.15      0.20      0.17         5\nweighted avg       0.45      0.60      0.51         5\n",
+        "n_test_samples": 5
+      },
+      "xgboost_cv": null,
+      "rf_cv": null,
+      "svm_cv": null,
+      "delta_xgboost_minus_rf": {
+        "accuracy": 0.0,
+        "f1_macro": -0.0555
+      },
+      "delta_xgboost_minus_svm": {
+        "accuracy": -0.2,
+        "f1_macro": -0.119
+      },
+      "saved_artifacts": false
+    },
+    "extended": {
+      "dataset": "extended",
+      "input_file": "F:\\FoodLabelAnalysisProject\\data\\processed\\extended_ml_dataset.csv",
+      "dataset_label": "OCR products + food_products_500 rule-labeled rows (PSEUDO-LABELS for the 500-row subset)",
+      "label_type": "pseudo_label_rule_based",
+      "rows": 520,
+      "train_rows": 390,
+      "test_rows": 130,
+      "features": [
+        "energy_kj",
+        "energy_kcal",
+        "fat_g",
+        "saturated_fat_g",
+        "carbohydrates_g",
+        "sugars_g",
+        "fiber_g",
+        "protein_g",
+        "salt_g",
+        "sodium_mg",
+        "additive_count",
+        "sugar_to_carb_ratio",
+        "saturated_fat_ratio",
+        "fat_to_energy_ratio",
+        "protein_to_energy_ratio",
+        "salt_level_category",
+        "additive_presence"
+      ],
+      "grade_classes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "grade_distribution": {
+        "A": 171,
+        "B": 196,
+        "C": 83,
+        "D": 55,
+        "F": 15
+      },
+      "min_class_count": 15,
+      "min_train_class_count": 11,
+      "singleton_classes": [],
+      "stratified_split": true,
+      "cv_splits": 5,
+      "cv_notes": [],
+      "xgboost_config": {
+        "estimator": "XGBClassifier (hist gradient boosting)",
+        "class_imbalance_handling": "inverse-frequency sample weights computed from the labels of each individual fit call (train folds only; scale_pos_weight is binary-only). Rare grades were NOT removed.",
+        "pipeline": [
+          "SimpleImputer(strategy='median')",
+          "ImbalancedAwareXGBClassifier(random_state=42, n_jobs=1)"
+        ],
+        "max_depth": 3,
+        "n_estimators": 300,
+        "learning_rate": 0.1,
+        "random_state": 42,
+        "tuning": {
+          "performed": true,
+          "reason": "Stratified cross-validation was feasible; parameters selected on the TRAIN split only (test set untouched).",
+          "grid": {
+            "classifier__max_depth": [
+              3,
+              6
+            ],
+            "classifier__n_estimators": [
+              100,
+              300
+            ],
+            "classifier__learning_rate": [
+              0.05,
+              0.1
+            ]
+          },
+          "scoring": "balanced_accuracy",
+          "cv_folds": 5,
+          "best_params": {
+            "classifier__learning_rate": 0.1,
+            "classifier__max_depth": 3,
+            "classifier__n_estimators": 300
+          },
+          "best_cv_score": 0.7193,
+          "cv_results_summary": [
+            {
+              "params": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 100
+              },
+              "mean_test_score": 0.6649,
+              "std_test_score": 0.0862,
+              "rank": 8
+            },
+            {
+              "params": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 300
+              },
+              "mean_test_score": 0.705,
+              "std_test_score": 0.0881,
+              "rank": 2
+            },
+            {
+              "params": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 6,
+                "classifier__n_estimators": 100
+              },
+              "mean_test_score": 0.6753,
+              "std_test_score": 0.1138,
+              "rank": 7
+            },
+            {
+              "params": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 6,
+                "classifier__n_estimators": 300
+              },
+              "mean_test_score": 0.6947,
+              "std_test_score": 0.1077,
+              "rank": 6
+            },
+            {
+              "params": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 100
+              },
+              "mean_test_score": 0.7018,
+              "std_test_score": 0.0906,
+              "rank": 3
+            },
+            {
+              "params": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 300
+              },
+              "mean_test_score": 0.7193,
+              "std_test_score": 0.0875,
+              "rank": 1
+            },
+            {
+              "params": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 6,
+                "classifier__n_estimators": 100
+              },
+              "mean_test_score": 0.698,
+              "std_test_score": 0.1005,
+              "rank": 4
+            },
+            {
+              "params": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 6,
+                "classifier__n_estimators": 300
+              },
+              "mean_test_score": 0.6979,
+              "std_test_score": 0.0917,
+              "rank": 5
+            }
+          ]
+        }
+      },
+      "rf_config": {
+        "pipeline": [
+          "SimpleImputer(strategy='median')",
+          "RandomForestClassifier(n_estimators=200, max_depth=8, class_weight='balanced', random_state=42)"
+        ]
+      },
+      "svm_config": {
+        "kernel": "rbf",
+        "class_weight": "balanced",
+        "pipeline": [
+          "SimpleImputer(strategy='median')",
+          "StandardScaler()",
+          "CalibratedClassifierCV(SVC, ensemble=False)"
+        ],
+        "C": 10.0,
+        "gamma": "scale",
+        "tuning": {
+          "performed": true,
+          "reason": "Stratified cross-validation was feasible; parameters selected on the TRAIN split only (test set untouched).",
+          "grid": {
+            "classifier__estimator__C": [
+              0.1,
+              1.0,
+              10.0
+            ],
+            "classifier__estimator__gamma": [
+              "scale",
+              0.1
+            ]
+          },
+          "scoring": "balanced_accuracy",
+          "cv_folds": 5,
+          "best_params": {
+            "classifier__estimator__C": 10.0,
+            "classifier__estimator__gamma": "scale"
+          },
+          "best_cv_score": 0.7142,
+          "cv_results_summary": [
+            {
+              "params": {
+                "classifier__estimator__C": 0.1,
+                "classifier__estimator__gamma": "scale"
+              },
+              "mean_test_score": 0.4958,
+              "std_test_score": 0.063,
+              "rank": 6
+            },
+            {
+              "params": {
+                "classifier__estimator__C": 0.1,
+                "classifier__estimator__gamma": 0.1
+              },
+              "mean_test_score": 0.5452,
+              "std_test_score": 0.0725,
+              "rank": 5
+            },
+            {
+              "params": {
+                "classifier__estimator__C": 1.0,
+                "classifier__estimator__gamma": "scale"
+              },
+              "mean_test_score": 0.6928,
+              "std_test_score": 0.0648,
+              "rank": 4
+            },
+            {
+              "params": {
+                "classifier__estimator__C": 1.0,
+                "classifier__estimator__gamma": 0.1
+              },
+              "mean_test_score": 0.6959,
+              "std_test_score": 0.0598,
+              "rank": 3
+            },
+            {
+              "params": {
+                "classifier__estimator__C": 10.0,
+                "classifier__estimator__gamma": "scale"
+              },
+              "mean_test_score": 0.7142,
+              "std_test_score": 0.0737,
+              "rank": 1
+            },
+            {
+              "params": {
+                "classifier__estimator__C": 10.0,
+                "classifier__estimator__gamma": 0.1
+              },
+              "mean_test_score": 0.7029,
+              "std_test_score": 0.0354,
+              "rank": 2
+            }
+          ]
+        }
+      },
+      "xgboost_test_metrics": {
+        "accuracy": 0.7846,
+        "balanced_accuracy": 0.7163,
+        "precision_macro": 0.7477,
+        "recall_macro": 0.7163,
+        "f1_macro": 0.7296,
+        "f1_weighted": 0.7842,
+        "per_class": [
+          {
+            "grade": "A",
+            "precision": 0.9024,
+            "recall": 0.881,
+            "f1": 0.8916,
+            "support": 42
+          },
+          {
+            "grade": "B",
+            "precision": 0.7647,
+            "recall": 0.7959,
+            "f1": 0.78,
+            "support": 49
+          },
+          {
+            "grade": "C",
+            "precision": 0.619,
+            "recall": 0.619,
+            "f1": 0.619,
+            "support": 21
+          },
+          {
+            "grade": "D",
+            "precision": 0.7857,
+            "recall": 0.7857,
+            "f1": 0.7857,
+            "support": 14
+          },
+          {
+            "grade": "F",
+            "precision": 0.6667,
+            "recall": 0.5,
+            "f1": 0.5714,
+            "support": 4
+          }
+        ],
+        "classes_absent_from_test": [],
+        "confusion_matrix": [
+          [
+            37,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            39,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            13,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            11,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            2
+          ]
+        ],
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           A       0.90      0.88      0.89        42\n           B       0.76      0.80      0.78        49\n           C       0.62      0.62      0.62        21\n           D       0.79      0.79      0.79        14\n           F       0.67      0.50      0.57         4\n\n    accuracy                           0.78       130\n   macro avg       0.75      0.72      0.73       130\nweighted avg       0.78      0.78      0.78       130\n",
+        "n_test_samples": 130
+      },
+      "rf_test_metrics": {
+        "accuracy": 0.7538,
+        "balanced_accuracy": 0.6711,
+        "precision_macro": 0.6555,
+        "recall_macro": 0.6711,
+        "f1_macro": 0.6584,
+        "f1_weighted": 0.7492,
+        "per_class": [
+          {
+            "grade": "A",
+            "precision": 0.8298,
+            "recall": 0.9286,
+            "f1": 0.8764,
+            "support": 42
+          },
+          {
+            "grade": "B",
+            "precision": 0.8,
+            "recall": 0.6531,
+            "f1": 0.7191,
+            "support": 49
+          },
+          {
+            "grade": "C",
+            "precision": 0.6087,
+            "recall": 0.6667,
+            "f1": 0.6364,
+            "support": 21
+          },
+          {
+            "grade": "D",
+            "precision": 0.7059,
+            "recall": 0.8571,
+            "f1": 0.7742,
+            "support": 14
+          },
+          {
+            "grade": "F",
+            "precision": 0.3333,
+            "recall": 0.25,
+            "f1": 0.2857,
+            "support": 4
+          }
+        ],
+        "classes_absent_from_test": [],
+        "confusion_matrix": [
+          [
+            39,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            32,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            14,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1
+          ]
+        ],
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           A       0.83      0.93      0.88        42\n           B       0.80      0.65      0.72        49\n           C       0.61      0.67      0.64        21\n           D       0.71      0.86      0.77        14\n           F       0.33      0.25      0.29         4\n\n    accuracy                           0.75       130\n   macro avg       0.66      0.67      0.66       130\nweighted avg       0.75      0.75      0.75       130\n",
+        "n_test_samples": 130
+      },
+      "svm_test_metrics": {
+        "accuracy": 0.7077,
+        "balanced_accuracy": 0.6112,
+        "precision_macro": 0.6577,
+        "recall_macro": 0.6112,
+        "f1_macro": 0.625,
+        "f1_weighted": 0.7065,
+        "per_class": [
+          {
+            "grade": "A",
+            "precision": 0.8205,
+            "recall": 0.7619,
+            "f1": 0.7901,
+            "support": 42
+          },
+          {
+            "grade": "B",
+            "precision": 0.6923,
+            "recall": 0.7347,
+            "f1": 0.7129,
+            "support": 49
+          },
+          {
+            "grade": "C",
+            "precision": 0.5833,
+            "recall": 0.6667,
+            "f1": 0.6222,
+            "support": 21
+          },
+          {
+            "grade": "D",
+            "precision": 0.6923,
+            "recall": 0.6429,
+            "f1": 0.6667,
+            "support": 14
+          },
+          {
+            "grade": "F",
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333,
+            "support": 4
+          }
+        ],
+        "classes_absent_from_test": [],
+        "confusion_matrix": [
+          [
+            32,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            36,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            14,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1
+          ]
+        ],
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           A       0.82      0.76      0.79        42\n           B       0.69      0.73      0.71        49\n           C       0.58      0.67      0.62        21\n           D       0.69      0.64      0.67        14\n           F       0.50      0.25      0.33         4\n\n    accuracy                           0.71       130\n   macro avg       0.66      0.61      0.63       130\nweighted avg       0.71      0.71      0.71       130\n",
+        "n_test_samples": 130
+      },
+      "xgboost_cv": {
+        "cv_folds": 5,
+        "cv_accuracy_mean": 0.8,
+        "cv_accuracy_std": 0.033,
+        "cv_balanced_accuracy_mean": 0.7193,
+        "cv_balanced_accuracy_std": 0.0875,
+        "note": "Cross-validation on the TRAIN split only — this is NOT an independent test result."
+      },
+      "rf_cv": {
+        "cv_folds": 5,
+        "cv_accuracy_mean": 0.7795,
+        "cv_accuracy_std": 0.0666,
+        "cv_balanced_accuracy_mean": 0.7174,
+        "cv_balanced_accuracy_std": 0.0909,
+        "note": "Cross-validation on the TRAIN split only — this is NOT an independent test result."
+      },
+      "svm_cv": {
+        "cv_folds": 5,
+        "cv_accuracy_mean": 0.7128,
+        "cv_accuracy_std": 0.0554,
+        "cv_balanced_accuracy_mean": 0.7142,
+        "cv_balanced_accuracy_std": 0.0737,
+        "note": "Cross-validation on the TRAIN split only — this is NOT an independent test result."
+      },
+      "delta_xgboost_minus_rf": {
+        "accuracy": 0.0308,
+        "f1_macro": 0.0712
+      },
+      "delta_xgboost_minus_svm": {
+        "accuracy": 0.0769,
+        "f1_macro": 0.1046
+      },
+      "saved_artifacts": true
+    }
+  }
+}

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodSense AI — Clinical-Grade Food Label Analysis & Nutritional Dashboard</title>
+    <meta name="description" content="FoodSense AI extracts validated nutrition facts, screens for additives and allergens, and delivers explainable A-F nutritional health grading from food labels.">
+    <!-- Google Fonts: Inter and Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../app/static/css/style.css">
+<style>html{width:390px}</style><script>document.addEventListener('DOMContentLoaded',function(){Element.prototype.scrollIntoView=function(){};var node=document.getElementById('results-section');while(node&&node!==document.body){Array.prototype.forEach.call(node.parentNode.children,function(c){if(c!==node&&c.tagName!=='SCRIPT'&&c.tagName!=='STYLE'){c.style.display='none';}});node=node.parentNode;}},true);window.addEventListener('load',function(){setTimeout(function(){var wide=[];document.querySelectorAll('*').forEach(function(el){if(el.offsetWidth>395){wide.push(el.tagName+(el.id?'#'+el.id:'')+(typeof el.className==='string'&&el.className?'.'+el.className.trim().replace(/\s+/g,'.'):'')+'='+el.offsetWidth);}});document.documentElement.setAttribute('data-wide',wide.slice(0,30).join(' || '));},300);});</script>
+    </head>
+<body>
+    <!-- Top Navigation Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="brand-logo" aria-label="FoodSense AI Home">
+                <span class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <path d="M9 12l2 2 4-4"/>
+                    </svg>
+                </span>
+                <span class="brand-name">FoodSense <span class="brand-badge">AI</span></span>
+            </a>
+            <nav class="nav" aria-label="Main Navigation">
+                <a href="#home">Home</a>
+                <a href="#upload-section">Analyze Label</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+            </nav>
+            <div class="header-action">
+                <a href="#upload-section" class="btn btn-sm btn-primary">Scan Food Label</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Evidence-Based Nutritional Intelligence</span>
+                    </div>
+                    <h1>AI Food Label Analysis & Nutritional Grading Dashboard</h1>
+                    <p>Instantly scan packaged food labels to extract verified nutrition facts, detect additives and allergens, and receive an explainable A–F health grade backed by deterministic scoring rules.</p>
+                    <div class="hero-actions">
+                        <a href="#upload-section" class="btn btn-primary btn-lg">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="17 8 12 3 7 8"/>
+                                <line x1="12" y1="3" x2="12" y2="15"/>
+                            </svg>
+                            <span>Analyze Food Label</span>
+                        </a>
+                        <a href="#how-it-works" class="btn btn-outline btn-lg">View Methodology</a>
+                    </div>
+                    <!-- Trust / Screening Highlights -->
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <span class="hl-dot hl-green"></span>
+                            <span>A–F Deterministic Grading</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="hl-dot hl-teal"></span>
+                            <span>Diabetes & Heart Screening</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="hl-dot hl-blue"></span>
+                            <span>Additives & Allergens Detection</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Dashboard Preview Card -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="preview-card-mockup">
+                        <div class="mockup-header">
+                            <div class="mockup-pill">Sample Grade Output</div>
+                            <span class="mockup-status">Validated Per 100g</span>
+                        </div>
+                        <div class="mockup-grade-row">
+                            <div class="mockup-grade-circle grade-a-bg">A</div>
+                            <div class="mockup-grade-info">
+                                <div class="mockup-grade-title">Generally Healthy</div>
+                                <div class="mockup-grade-sub">Score: 85/100 · High fiber, low sugar</div>
+                            </div>
+                        </div>
+                        <div class="mockup-metrics">
+                            <div class="mockup-metric">
+                                <span class="m-label">Energy</span>
+                                <span class="m-val">184 kcal</span>
+                            </div>
+                            <div class="mockup-metric">
+                                <span class="m-label">Sugars</span>
+                                <span class="m-val">3.2 g</span>
+                            </div>
+                            <div class="mockup-metric">
+                                <span class="m-label">Protein</span>
+                                <span class="m-val">9.8 g</span>
+                            </div>
+                            <div class="mockup-metric">
+                                <span class="m-label">Salt</span>
+                                <span class="m-val">0.24 g</span>
+                            </div>
+                        </div>
+                        <div class="mockup-footer">
+                            <span class="m-shield-icon">🛡️</span>
+                            <span>No harmful additives or high sodium detected</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section id="upload-section" class="upload-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-eyebrow">Image Analysis</span>
+                    <h2 class="section-title">Upload a Food Label</h2>
+                    <p class="section-subtitle">Take or upload a clear picture of the nutrition facts table and ingredients panel.</p>
+                </div>
+
+                <div class="upload-card">
+                    <!-- Drop Zone -->
+                    <div class="drop-zone" id="drop-zone" tabindex="0" role="button" aria-label="Drop food label image here or press Enter to browse files">
+                        <div class="drop-icon-wrapper">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/>
+                                <path d="M12 12v9"/>
+                                <path d="m16 16-4-4-4 4"/>
+                            </svg>
+                        </div>
+                        <p class="drop-primary-text">Drag and drop your food label image here</p>
+                        <p class="drop-secondary-text">or <span class="text-accent">browse files</span> from your computer</p>
+                        <div class="drop-format-pill">
+                            <span>PNG, JPG, JPEG, WEBP · Max 10 MB</span>
+                        </div>
+                        <input type="file" id="file-input" accept=".png, .jpg, .jpeg, .webp" hidden aria-label="Upload food label image">
+                        <button id="browse-btn" class="btn btn-outline mt-3" type="button">Select Image</button>
+                    </div>
+
+                    <!-- File Preview Area -->
+                    <div class="preview-area hidden" id="preview-area">
+                        <div class="preview-thumb-container">
+                            <img id="image-preview" src="" alt="Selected food label preview">
+                        </div>
+                        <div class="preview-details">
+                            <div class="file-info-header">
+                                <span id="file-name" class="font-semibold">filename.jpg</span>
+                                <span id="file-size" class="badge">1.2 MB</span>
+                            </div>
+                            <p class="preview-note">Image ready for OCR text extraction and nutritional grading.</p>
+                            <button id="remove-btn" class="btn btn-text text-danger" type="button">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="18" y1="6" x2="6" y2="18"/>
+                                    <line x1="6" y1="6" x2="18" y2="18"/>
+                                </svg>
+                                <span>Remove Image</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Upload Actions -->
+                    <div class="upload-actions mt-4">
+                        <button id="analyze-btn" class="btn btn-primary btn-large" disabled type="button">
+                            <span class="btn-text">Analyze Image</span>
+                            <div class="spinner hidden" id="loading-spinner" aria-hidden="true"></div>
+                        </button>
+                    </div>
+
+                    <!-- Real backend progress (stage text from the status endpoint) -->
+                    <p class="analysis-progress hidden" id="analysis-progress" role="status" aria-live="polite">
+                        <span class="analysis-progress-dot" aria-hidden="true"></span>
+                        <span class="analysis-progress-text" id="analysis-progress-text"></span>
+                    </p>
+                </div>
+
+                <!-- Banners for Errors & System Warnings -->
+                <div id="error-banner" class="alert alert-danger hidden" aria-live="assertive"></div>
+                <div id="warning-banner" class="alert alert-warning hidden" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             Results Page (reference: "Desktop results page.pdf")
+             A clean consumer dashboard: circular grade badge + health
+             score, compact nutrient rows with bars and status pills,
+             Good / Watch out insight cards, a recommendation banner and
+             four accessible accordions. app.js fills every value from the
+             real /api/analyze-image response — nothing is hardcoded.
+             ============================================================ -->
+        <section id="results-section" class="results-section hidden">
+            <div class="container rs-page">
+
+                <!-- Results page header -->
+                <header class="rs-header">
+                    <span class="rs-wordmark">FoodSense</span>
+                    <div class="rs-header-actions">
+                        <span class="file-name-pill" id="result-filename">Label Processed</span>
+                        <button id="reset-top-btn" class="rs-btn reset-trigger" type="button">Scan another label</button>
+                    </div>
+                </header>
+
+                <!-- Visible labelling for opt-in demo mode (?demo=1): sample data
+                     must never be mistaken for a real analysis result -->
+                <div id="demo-banner" class="alert alert-warning hidden" role="status">
+                    <div class="alert-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="16" x2="12" y2="12"/>
+                            <line x1="12" y1="8" x2="12.01" y2="8"/>
+                        </svg>
+                    </div>
+                    <div class="alert-content"><strong>Demonstration data.</strong> The results on this page are sample content shown for interface demonstration — they are not the result of a real label analysis.</div>
+                </div>
+
+                <!-- User-facing warnings (image quality / partially read table) -->
+                <div id="results-warnings" class="alert alert-warning hidden" aria-live="polite">
+                    <div class="alert-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                            <line x1="12" y1="9" x2="12" y2="13"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <div class="alert-content">
+                        <strong>Notice regarding image clarity:</strong>
+                        <ul id="results-warnings-list" class="warnings-list"></ul>
+                    </div>
+                </div>
+
+                <!-- Incomplete analysis state: no nutrition values were read,
+                     so no health score is shown (never a fabricated score) -->
+                <div id="incomplete-state" class="rs-card rs-incomplete hidden" role="status">
+                    <h2 class="rs-incomplete-title">We couldn&rsquo;t read enough of this label</h2>
+                    <p class="rs-incomplete-text">No nutrition values were detected, so no health score can be calculated. Please upload a clear, straight-facing photo of the nutrition facts table and try again.</p>
+                </div>
+
+                <!-- A. OVERALL HEALTH SCORE -->
+                <section class="rs-card" id="score-card" aria-labelledby="score-heading">
+                    <h2 class="visually-hidden" id="score-heading">Overall health score</h2>
+                    <div class="rs-score-row">
+                        <div class="rs-grade-circle" id="grade-circle" data-grade="" aria-hidden="true">&mdash;</div>
+                        <div class="rs-score-info">
+                            <p class="rs-score-eyebrow" id="health-score">Health score</p>
+                            <h3 class="rs-score-headline" id="grade-status">Not enough information</h3>
+                            <p class="rs-score-summary" id="grade-summary">&mdash;</p>
+                        </div>
+                    </div>
+                    <div class="rs-scale" id="grade-scale" aria-hidden="true"></div>
+                    <p class="visually-hidden" id="grade-scale-text"></p>
+                </section>
+
+                <!-- B. WHAT'S IN 100 G -->
+                <section class="rs-card" id="nutrient-card" aria-labelledby="nutrient-heading">
+                    <h3 class="rs-card-title" id="nutrient-heading">What's in 100 g</h3>
+                    <p class="rs-card-sub">Colour and label tell you if each nutrient is low, medium or high.</p>
+                    <div class="rs-nutrient-rows" id="nutrient-rows"></div>
+                    <p class="text-small text-muted mt-3" id="salt-estimate-note"></p>
+                    <p class="text-small text-muted" id="nutrition-basis-note">Values are extracted from the label and compared on a per 100 g basis using the project's documented grading thresholds. Some labels print values per serving &mdash; check the basis shown on the physical package.</p>
+                </section>
+
+                <!-- C. POSITIVE & CAUTIONARY INSIGHTS -->
+                <div class="rs-insight-grid">
+                    <article class="rs-card rs-insight rs-insight-good" aria-labelledby="insight-good-heading">
+                        <h3 class="rs-insight-heading" id="insight-good-heading">Good</h3>
+                        <p class="rs-insight-text" id="insight-good-text">&mdash;</p>
+                    </article>
+                    <article class="rs-card rs-insight rs-insight-watch" aria-labelledby="insight-watch-heading">
+                        <h3 class="rs-insight-heading" id="insight-watch-heading">Watch out</h3>
+                        <p class="rs-insight-text" id="insight-watch-text">&mdash;</p>
+                    </article>
+                </div>
+
+                <!-- D. WHAT SHOULD I DO? -->
+                <section class="rs-recommendation" id="recommendation-card" aria-labelledby="recommendation-heading">
+                    <p class="rs-recommendation-eyebrow" id="recommendation-heading">What should I do?</p>
+                    <p class="rs-recommendation-text" id="recommendation-text">&mdash;</p>
+                </section>
+
+                <!-- E. EXPANDABLE HEALTH & INGREDIENT PANELS -->
+                <div class="rs-accordion-grid">
+                    <!-- 1. Diabetes -->
+                    <div class="rs-card rs-accordion">
+                        <button class="rs-accordion-btn" type="button" id="diabetes-toggle"
+                                aria-expanded="false" aria-controls="diabetes-panel">
+                            <svg class="rs-accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                            <span class="rs-accordion-title">For people with diabetes<span class="rs-accordion-status" id="diabetes-status-pill">&mdash;</span></span>
+                        </button>
+                        <div class="rs-accordion-panel hidden" id="diabetes-panel" role="region" aria-labelledby="diabetes-toggle">
+                            <p id="diabetes-text" class="rs-accordion-body">&mdash;</p>
+                            <p class="text-small text-muted screening-basis">Screening basis: sugars and carbohydrate values per 100 g compared with the project's documented grading thresholds (moderate sugars &gt; 10 g, high sugars &gt; 22 g per 100 g &mdash; see &quot;How is this score calculated?&quot;).</p>
+                            <p class="text-small text-muted">Always monitor individual glycemic response and adhere to personal dietary plans.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Heart health -->
+                    <div class="rs-card rs-accordion">
+                        <button class="rs-accordion-btn" type="button" id="heart-toggle"
+                                aria-expanded="false" aria-controls="heart-panel">
+                            <svg class="rs-accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                            <span class="rs-accordion-title">For heart health<span class="rs-accordion-status" id="heart-status-pill">&mdash;</span></span>
+                        </button>
+                        <div class="rs-accordion-panel hidden" id="heart-panel" role="region" aria-labelledby="heart-toggle">
+                            <p id="heart-text" class="rs-accordion-body">&mdash;</p>
+                            <p class="text-small text-muted screening-basis">Screening basis: saturated fat and salt values per 100 g compared with the project's documented grading thresholds (moderate: saturated fat &gt; 1.5 g, salt &gt; 0.3 g; high: saturated fat &gt; 5 g, salt &gt; 1.5 g per 100 g &mdash; see &quot;How is this score calculated?&quot;).</p>
+                            <p class="text-small text-muted">Cardiovascular health requires monitoring total diet, portion sizes, and physical activity.</p>
+                        </div>
+                    </div>
+
+                    <!-- 3. Ingredients & allergens -->
+                    <div class="rs-card rs-accordion">
+                        <button class="rs-accordion-btn" type="button" id="ingredients-toggle"
+                                aria-expanded="false" aria-controls="ingredients-panel">
+                            <svg class="rs-accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                            <span class="rs-accordion-title">Ingredients &amp; allergens</span>
+                        </button>
+                        <div class="rs-accordion-panel hidden" id="ingredients-panel" role="region" aria-labelledby="ingredients-toggle">
+                            <p class="rs-accordion-label">Ingredients</p>
+                            <p id="det-ingredients" class="rs-accordion-body">&mdash;</p>
+                            <p class="text-small text-muted" id="det-additives-line"></p>
+                            <p class="rs-accordion-label">Allergens</p>
+                            <p id="det-allergens" class="rs-accordion-body font-semibold">&mdash;</p>
+                            <p class="text-small text-muted" id="allergen-note"></p>
+                            <p class="text-small text-muted">Non-detection does not prove a product is allergen-free. Always inspect the physical packaging for cross-contamination warnings.</p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Scoring methodology -->
+                    <div class="rs-card rs-accordion">
+                        <button class="rs-accordion-btn" type="button" id="methodology-toggle"
+                                aria-expanded="false" aria-controls="methodology-panel">
+                            <svg class="rs-accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                            <span class="rs-accordion-title">How is this score calculated?</span>
+                        </button>
+                        <div class="rs-accordion-panel hidden" id="methodology-panel" role="region" aria-labelledby="methodology-toggle">
+                            <p class="rs-accordion-body">Every product starts at 80 points. Points are deducted for sugars, saturated fat, salt, energy density and additives, and added for protein and fibre, using only the values detected on this label.</p>
+                            <ul class="rs-method-list">
+                                <li>Sugars: &gt; 22 g/100 g &rarr; &minus;20 pts; &gt; 10 g &rarr; &minus;10 pts</li>
+                                <li>Saturated fat: &gt; 5 g/100 g &rarr; &minus;20 pts; &gt; 1.5 g &rarr; &minus;5 pts</li>
+                                <li>Salt: &gt; 1.5 g/100 g &rarr; &minus;20 pts; &gt; 0.3 g &rarr; &minus;5 pts</li>
+                                <li>Energy: &gt; 400 kcal/100 g &rarr; &minus;10 pts</li>
+                                <li>Additives: &minus;2 pts each (max &minus;10 pts)</li>
+                                <li>Protein: &gt; 10 g/100 g &rarr; +10 pts; &gt; 5 g &rarr; +5 pts</li>
+                                <li>Fibre: &gt; 6 g/100 g &rarr; +10 pts; &gt; 3 g &rarr; +5 pts</li>
+                            </ul>
+                            <p class="text-small text-muted">Grade bands: A &ge; 80, B 65&ndash;79, C 50&ndash;64, D 35&ndash;49, F &lt; 35. Missing values count as neutral (0 points) &mdash; absent data is never turned into zeros or hidden penalties.</p>
+                            <p class="rs-accordion-label">This product's score drivers</p>
+                            <ul id="why-list" class="rs-method-list"></ul>
+                            <p class="text-small text-muted">This is a project-specific, deterministic methodology created for academic purposes. It is not a medically authoritative assessment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOOTER DISCLAIMER -->
+                <p class="rs-disclaimer">For information only. Not medical advice. People with medical conditions should follow their healthcare professional's guidance.</p>
+
+                <!-- Hidden technical/debug details — developer console & hidden panel only -->
+                <p class="hidden" id="ai-assisted-note" style="display: none !important;" aria-hidden="true">AI-assisted analysis used.</p>
+                <div id="tech-details" class="hidden" aria-hidden="true"></div>
+
+                <!-- Bottom Reset Action -->
+                <div class="rs-actions text-center">
+                    <button id="reset-btn" class="rs-btn reset-trigger" type="button">Scan another label</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="how-it-works-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-eyebrow">Architecture Workflow</span>
+                    <h2 class="section-title">How FoodSense AI Works</h2>
+                    <p class="section-subtitle">An end-to-end pipeline engineered for transparent, reproducible nutritional intelligence.</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-badge">1</div>
+                        <h3>Upload Food Label</h3>
+                        <p class="text-muted">High-resolution upload of any packaged food label or nutritional fact panel.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge">2</div>
+                        <h3>OCR Reads Text</h3>
+                        <p class="text-muted">Multilingual Optical Character Recognition extracts all visible packaging text.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge">3</div>
+                        <h3>AI Extracts Nutrition</h3>
+                        <p class="text-muted">Rule algorithms clean the text and map it to structured, validated nutrient fields.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-badge">4</div>
+                        <h3>ML Predicts Grade</h3>
+                        <p class="text-muted">Transparent scoring evaluates positive and negative nutrients into an explainable A–F grade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Features Section -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-eyebrow">Core Capabilities</span>
+                    <h2 class="section-title">System Features</h2>
+                    <p class="section-subtitle">Engineered with clinical precision to assist consumers and nutrition professionals.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="card feature-card">
+                        <div class="feature-icon icon-teal">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2v20"/><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+                        </div>
+                        <h3>OCR Text Extraction</h3>
+                        <p class="text-muted">Robust optical character recognition powered by PaddleOCR with multi-stage image preprocessing.</p>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon icon-green">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <h3>Nutrition Analysis</h3>
+                        <p class="text-muted">Automatic extraction of calories, macronutrients, and micronutrients with unit validation.</p>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon icon-blue">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        </div>
+                        <h3>Ingredient Detection</h3>
+                        <p class="text-muted">Identifies primary ingredients and detects key structural dietary components.</p>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon icon-amber">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <h3>Additive Detection</h3>
+                        <p class="text-muted">Spots E-numbers, preservatives, stabilizers, and artificial sweeteners in packaging text.</p>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon icon-red">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <h3>Allergen Detection</h3>
+                        <p class="text-muted">Flags potential major allergens including milk, gluten, nuts, and soy for safety checks.</p>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon icon-emerald">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>AI-Based A-F Grading</h3>
+                        <p class="text-muted">Transparent, explainable machine-learning nutritional grading with auditable thresholds.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section text-center">
+            <div class="container">
+                <div class="about-card max-w-3xl mx-auto">
+                    <span class="section-eyebrow">Academic & Informational Demonstration</span>
+                    <h2 class="section-title">About FoodSense AI</h2>
+                    <p class="text-muted mt-3 leading-relaxed">FoodSense AI is a health-technology demonstration platform developed to showcase automated computer vision and natural language understanding applied to packaged food labels. Because OCR accuracy varies with package orientation and print quality, all predictions should be manually verified against the physical product. This tool is not intended for diagnostic or clinical medical use.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="brand-logo footer-logo">
+                        <span class="logo-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                        </span>
+                        <span>FoodSense AI</span>
+                    </a>
+                    <p class="footer-tagline">Clinical-Grade Food Label Analysis & Explainable Nutritional Grading</p>
+                </div>
+                <div class="footer-nav">
+                    <div class="footer-col">
+                        <span class="footer-col-title">Platform</span>
+                        <a href="#home">Home</a>
+                        <a href="#upload-section">Analyze Label</a>
+                        <a href="#how-it-works">Architecture</a>
+                    </div>
+                    <div class="footer-col">
+                        <span class="footer-col-title">Capabilities</span>
+                        <a href="#features">Nutrition Analysis</a>
+                        <a href="#features">Condition Screening</a>
+                        <a href="#about">Research Scope</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FoodSense AI. For informational and demonstration purposes only.</p>
+                <p class="text-small">Built with precision for health-conscious consumers and nutrition researchers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Frontend Application Logic -->
+    <script src="../app/static/js/app.js"></script>
+</body>
+</html>

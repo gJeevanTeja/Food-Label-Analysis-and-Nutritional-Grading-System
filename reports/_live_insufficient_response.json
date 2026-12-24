@@ -1,0 +1,119 @@
+{
+  "comparison": {
+    "agree": null,
+    "explanation": "",
+    "message": "Comparison unavailable — one of the two grades is missing.",
+    "ml_grade": null,
+    "rule_based_grade": "C"
+  },
+  "grading": {
+    "explanation": "High salt (1.690g).",
+    "fields_available": 1,
+    "grade": "C",
+    "methodology": "project-specific rule-based grading (not medically authoritative)",
+    "score": 60,
+    "status": "completed"
+  },
+  "grading_status": "completed",
+  "ingredients": {
+    "additive_count": 0,
+    "additives": [],
+    "allergens": [],
+    "detected": [],
+    "e_numbers": [],
+    "raw": {
+      "additive_count": 0,
+      "allergen_terms": "",
+      "detected_additive_categories": "",
+      "detected_e_numbers": "",
+      "detected_ingredients": "No reliable ingredients detected",
+      "extraction_status": "no_section"
+    },
+    "status": "no_section"
+  },
+  "ingredients_and_additives": {
+    "additive_count": 0,
+    "allergen_terms": "",
+    "detected_additive_categories": "",
+    "detected_e_numbers": "",
+    "detected_ingredients": "No reliable ingredients detected",
+    "extraction_status": "no_section"
+  },
+  "message": "Analysis completed.",
+  "nutrition": {
+    "carbohydrates_g": null,
+    "energy_kcal": null,
+    "energy_kj": null,
+    "extraction_confidence": 0.1,
+    "extraction_coverage": "1/10",
+    "extraction_status": "partial",
+    "fat_g": null,
+    "fiber_g": null,
+    "protein_g": null,
+    "salt_g": 1.69,
+    "salt_g_estimated": null,
+    "salt_is_estimated": false,
+    "saturated_fat_g": null,
+    "sodium_mg": null,
+    "sugars_g": null
+  },
+  "ocr": {
+    "cleaned_text": "s autritionnelles poic 20r at poue 21g meemes/averae nuttion petr a ue 250 po w9 pe 2107 inotation/valori nutrztonall 100g s20 3t pro2ty med/gomiddekde 21g voadhgswaarde valeur énergétique/ 1729/ 363/ 4% energy/energia/energle (kj/kcal) 411 86 matières grasses/fat/ materie 10.8 23 3% grasse/veten (g) dont saturés/of which is 1.04 02 1% saturates/dl cul di satur/ waarvan verzadigd (g) glucides/carbohydratos/gluci- 58.2 122 5% d/koothydraten (g) dont sucres/of which is 3.8 08 1% sugars/di cul di zucchero/ waarvan sulkers (g) fibres alimentaires/fiber/ 9.3 2 fibre alimentariwoedingsvezel (g) protelnes/protein/ 15.6 3.3 7% proteine/ewiten (g) sel/sa/sale/zout (g) 1.69 0.33 6%",
+    "confidence": 0.885813935284029,
+    "confidence_percentage": 88.6,
+    "error": null,
+    "preprocessing_method": "standard",
+    "status": "success",
+    "text": "s Autritionnelles\npoic\n20r\nat poue 21g\nmeemes/Averae nuttion\npetr\na ue 250\npo\nW9 pe 2107\ninotation/Valori nutrztonall\n100g\nS20\n3t pro2ty\nmed/Gomiddekde\n21g\nvoadhgswaarde\nValeur énergétique/\n1729/\n363/\n4%\nEnergy/Energia/Energle (kJ/kcal)\n411\n86\nMatières Grasses/Fat/ Materie\n10.8\n23\n3%\nGrasse/Veten (g)\nDont saturés/Of which is\n1.04\n02\n1%\nsaturates/Dl cul di satur/\nWaarvan verzadigd (g)\nGlucides/Carbohydratos/Gluci-\n58.2\n122\n5%\nd/Koothydraten (g)\nDont sucres/Of which is\n3.8\n08\n1%\nsugars/Di cul di zucchero/\nWaarvan sulkers (g)\nFibres alimentaires/Fiber/\n9.3\n2\nFibre alimentariWoedingsvezel (g)\nProtelnes/Protein/\n15.6\n3.3\n7%\nProteine/Ewiten (g)\nSel/Sa/Sale/Zout (g)\n1.69 0.33\n6%",
+    "total_regions": 57
+  },
+  "prediction": {
+    "confidence": null,
+    "confidence_level": null,
+    "confidence_percentage": null,
+    "feature_coverage": null,
+    "grade": null,
+    "label_type": null,
+    "probabilities": {},
+    "status": "insufficient_data"
+  },
+  "prediction_warnings": [
+    "Only 1 nutrition value(s) were read — too few for a meaningful ML prediction."
+  ],
+  "product": {
+    "barcode": "3245550078964",
+    "image": "3245550078964_nutrition.jpg",
+    "saved_as": "17c1f6b3eb_3245550078964_nutrition.jpg"
+  },
+  "status": "success",
+  "success": true,
+  "timings": {
+    "cleaning_s": 0.001,
+    "decode_check_s": 0.034,
+    "grading_s": 0.0,
+    "image_size": [
+      400,
+      288
+    ],
+    "ingredients_s": 0.006,
+    "ml_s": 0.0,
+    "nutrition_s": 0.036,
+    "ocr_budget_reached": false,
+    "ocr_budget_s": 90.0,
+    "ocr_passes": 1,
+    "ocr_passes_s": {
+      "standard": 106.164
+    },
+    "ocr_s": 106.176,
+    "ocr_working_size": [
+      833,
+      600
+    ],
+    "total_pipeline_s": 106.253
+  },
+  "warnings": [
+    "Only 1 nutrition value(s) were read — too few for a meaningful ML prediction.",
+    "Only part of the nutrition table could be read — coverage 1/10.",
+    "No reliable ingredient list was detected on this label."
+  ]
+}

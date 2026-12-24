@@ -1,0 +1,127 @@
+{
+  "comparison": {
+    "agree": true,
+    "explanation": "The rule-based grade is deterministic and reproducible from the published thresholds; the ML grade is learned from rule-generated training data and carries its own confidence.",
+    "message": "Rule-based and ML predictions agree.",
+    "ml_grade": "D",
+    "rule_based_grade": "D"
+  },
+  "grading": {
+    "explanation": "High sugar (27.0g); High saturated fat (6.3g); Moderate salt (0.490g); High calorie density (476.0 kcal); Good protein source (7.6g); Good fibre source (5.2g).",
+    "fields_available": 9,
+    "grade": "D",
+    "methodology": "project-specific rule-based grading (not medically authoritative)",
+    "score": 35,
+    "status": "completed"
+  },
+  "grading_status": "completed",
+  "ingredients": {
+    "additive_count": 0,
+    "additives": [],
+    "allergens": [],
+    "detected": [
+      "3g glucides 66g dont sucres 27 g fibres alimentaires 5",
+      "2g protéines 7",
+      "6g sel 0"
+    ],
+    "e_numbers": [],
+    "raw": {
+      "additive_count": 0,
+      "allergen_terms": "",
+      "detected_additive_categories": "",
+      "detected_e_numbers": "",
+      "detected_ingredients": "3g glucides 66g dont sucres 27 g fibres alimentaires 5, 2g protéines 7, 6g sel 0",
+      "extraction_status": "fallback_scan"
+    },
+    "status": "fallback_scan"
+  },
+  "ingredients_and_additives": {
+    "additive_count": 0,
+    "allergen_terms": "",
+    "detected_additive_categories": "",
+    "detected_e_numbers": "",
+    "detected_ingredients": "3g glucides 66g dont sucres 27 g fibres alimentaires 5, 2g protéines 7, 6g sel 0",
+    "extraction_status": "fallback_scan"
+  },
+  "message": "Analysis completed.",
+  "nutrition": {
+    "carbohydrates_g": 66.0,
+    "energy_kcal": 476.0,
+    "energy_kj": 1996.0,
+    "extraction_confidence": 0.9,
+    "extraction_coverage": "9/10",
+    "extraction_status": "success",
+    "fat_g": 19.0,
+    "fiber_g": 5.2,
+    "protein_g": 7.6,
+    "salt_g": 0.49,
+    "salt_g_estimated": null,
+    "salt_is_estimated": false,
+    "saturated_fat_g": 6.3,
+    "sodium_mg": null,
+    "sugars_g": 27.0
+  },
+  "ocr": {
+    "cleaned_text": "valeurs nutritionnelles moyennes pour 100 g énergie 1996kj/476 kcal matières grasses 19g - dont acides gras saturés 6,3g glucides 66g dont sucres 27 g fibres alimentaires 5,2g protéines 7,6g sel 0,49g",
+    "confidence": 0.9919366637865702,
+    "confidence_percentage": 99.2,
+    "error": null,
+    "preprocessing_method": "standard",
+    "status": "success",
+    "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\nÉnergie\n1996kJ/476 kcal\nMatières grasses\n19g\n- dont acides gras saturés\n6,3g\nGlucides\n66g\ndont sucres\n27 g\nFibres alimentaires\n5,2g\nProtéines\n7,6g\nSel\n0,49g",
+    "total_regions": 18
+  },
+  "prediction": {
+    "confidence": 0.9062,
+    "confidence_level": "High",
+    "confidence_percentage": 90.62,
+    "feature_coverage": 0.941,
+    "grade": "D",
+    "label_type": "pseudo_label_rule_based",
+    "probabilities": {
+      "A": 0.0051,
+      "B": 0.0089,
+      "C": 0.0593,
+      "D": 0.9062,
+      "F": 0.0206
+    },
+    "status": "completed"
+  },
+  "prediction_warnings": [
+    "This model was trained with rule-generated (pseudo) labels, so the prediction approximates the project's own grading rules rather than an external ground truth."
+  ],
+  "product": {
+    "barcode": "3229820100234",
+    "image": "3229820100234_nutrition.jpg",
+    "saved_as": "2134014420_3229820100234_nutrition.jpg"
+  },
+  "status": "success",
+  "success": true,
+  "timings": {
+    "cleaning_s": 0.002,
+    "decode_check_s": 0.078,
+    "grading_s": 0.0,
+    "image_size": [
+      191,
+      400
+    ],
+    "ingredients_s": 0.009,
+    "ml_s": 1.065,
+    "nutrition_s": 0.018,
+    "ocr_budget_reached": false,
+    "ocr_budget_s": 90.0,
+    "ocr_passes": 1,
+    "ocr_passes_s": {
+      "standard": 66.275
+    },
+    "ocr_s": 66.399,
+    "ocr_working_size": [
+      573,
+      1200
+    ],
+    "total_pipeline_s": 67.571
+  },
+  "warnings": [
+    "This model was trained with rule-generated (pseudo) labels, so the prediction approximates the project's own grading rules rather than an external ground truth."
+  ]
+}

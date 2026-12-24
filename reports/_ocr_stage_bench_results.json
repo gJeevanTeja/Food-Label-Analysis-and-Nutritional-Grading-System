@@ -1,0 +1,2354 @@
+[
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "baseline",
+  "config_kwargs": {},
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.749,
+  "predict_s": 95.025,
+  "stages_s": {
+   "doc_orientation": 1.024,
+   "doc_unwarping": 6.038,
+   "text_detection": 44.898,
+   "text_recognition": 35.581,
+   "textline_orientation": 7.068
+  },
+  "engine_init_s": 54.712,
+  "ts": "2026-10-23 09:39:41",
+  "regions": 18,
+  "avg_conf": 0.9919,
+  "chars": 183,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996kJ/476 kcal\nMati\u00e8res grasses\n19g\n- dont acides gras satur\u00e9s\n6,3g\nGlucides\n66g\ndont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "ingredients",
+  "image_file": "4014400925319_ingredients.jpg",
+  "config": "baseline",
+  "config_kwargs": {},
+  "orig_size": [
+   366,
+   400
+  ],
+  "working_size": [
+   600,
+   655
+  ],
+  "preprocess_s": 0.685,
+  "predict_s": 170.836,
+  "stages_s": {
+   "doc_orientation": 0.203,
+   "doc_unwarping": 4.738,
+   "text_detection": 20.961,
+   "text_recognition": 138.601,
+   "textline_orientation": 6.135
+  },
+  "engine_init_s": 54.712,
+  "ts": "2026-10-23 09:42:33",
+  "regions": 24,
+  "avg_conf": 0.9773,
+  "chars": 1695,
+  "nutrition_coverage": "0/10",
+  "nutrition_status": "empty",
+  "nutrition_fields": [],
+  "ingredient_status": "section_found",
+  "ingredients": "zucker, mais glukosesirup, butterreinfett, sahne (6, kondensierte s\u00fc\u00dfmolke, butter, salz, rohrzuckersirup, sonnenblumen\u00f6l, emulgator lecithine (soja, aroma, kann auch anteile von haselnuss, mandel, anderen n\u00fcssen und weizen enthalten, wir bitten um ihr verst\u00e4ndnis, pop-corn enrob\u00e9 de caramel cr\u00e9meux (74, ingr\u00e9dients: sucre, mais, sirop de glucose, beurre concentr\u00e9, cr\u00e8me (6, lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de sucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja, ar\u00f4me, peut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9, malgr\u00e9 notre extr\u00eame vigilance, merci de votre compr\u00e9hension, popcorn with caramel coating (74, popped maize, glucose syrup, butterfat (milk, cream (milk) (6.7, condensed whey (milk, butter (milk, sait partially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings, for allergens, see ingredients in bold, may also contain hazelnuts, almonds, other nuts and wheat, warning: may contain the occasional unpopped kernel, popcorn omhuld met een caramel-room-laag (74, mais glucosestroop, botervet, room (6, gecondenseerde wei, boter, zout, rietsuikerstroo zonnebloemolie, emulgator: lecithinen (soja, kan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten, ondanks de grootste zorgvuldigheid, kunnen niet gepofte maiskorrels of delen van maiskorrels aanwezigziin v, sugar",
+  "allergens": "milk, nut, soya, tree nut, wheat",
+  "e_numbers": "",
+  "text": "Popcorn mit Sahne-Karamell-Uberzug (74%). Zutaten: Zucker, Mais\nGlukosesirup, Butterreinfett, Sahne (6,7 %), kondensierte S\u00fc\u00dfmolke, Butter.\nSalz, Rohrzuckersirup, Sonnenblumen\u00f6l, Emulgator Lecithine (Soja), Aroma.\nKann auch Anteile von Haselnuss, Mandel, anderen N\u00fcssen und Weizen enthalten.\nTrotz gr\u00f6\u00dfter Sorgfalt k\u00f6nnen nicht aufgepoppte Maisk\u00f6rner oder Teile von Maisk\u00f6rmem\nenthalten sein. Wir bitten um Ihr Verst\u00e4ndnis.\nPop-corn enrob\u00e9 de caramel cr\u00e9meux (74 %). Ingr\u00e9dients: sucre, mais, sirop de\nglucose, beurre concentr\u00e9, cr\u00e8me (6,7 %), lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de\nsucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja), ar\u00f4me.\nPeut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9.\nMalgr\u00e9 notre extr\u00eame vigilance, la pr\u00e9sence de grains de mais ou d'\u00e9clats de grains de\nmais non souffl\u00e9s n'est pas enti\u00e9rement \u00e0 exclure. Merci de votre compr\u00e9hension.\nPopcorn with caramel coating (74 %). Ingredients: sugar, popped maize, glucose\nsyrup, butterfat (milk), cream (milk) (6.7 %), condensed whey (milk), butter (milk), sait\npartially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings.\nFor allergens, see ingredients in bold.\nMay also contain hazelnuts, almonds, other nuts and wheat.\nWarning: May contain the occasional unpopped kernel.\nPopcorn omhuld met een caramel-room-laag (74 %). Ingredienten: suiker, mais\nglucosestroop, botervet, room (6,7%), gecondenseerde wei, boter, zout, rietsuikerstroo\nzonnebloemolie, emulgator: lecithinen (soja), aroma.\nKan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten.\nOndanks de grootste zorgvuldigheid, kunnen niet gepofte maiskorrels of delen van maiskorrels\naanwezigziin V",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "baseline",
+  "config_kwargs": {},
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.22,
+  "predict_s": 126.158,
+  "stages_s": {
+   "doc_orientation": 0.148,
+   "doc_unwarping": 5.028,
+   "text_detection": 22.959,
+   "text_recognition": 84.105,
+   "textline_orientation": 13.536
+  },
+  "engine_init_s": 54.712,
+  "ts": "2026-10-23 09:44:40",
+  "regions": 48,
+  "avg_conf": 0.9847,
+  "chars": 408,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION*Per 100g\nPer serve/%GDA*Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars(g)\n1.8\n1.3\n1%\n-Added Sugarslg)\n1.1\n0.8\n-Fiber (g)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\n-Saturated Fat (g (not more than)\n8.2\n5.7\n29%\n-Trans Fat (g) (not more than)\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA per serve\nIron (mg)\n6.90\n4.8\n17%\n#Guideline Daily Amounts of an average adu",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "baseline",
+  "config_kwargs": {},
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 1.241,
+  "predict_s": 165.803,
+  "stages_s": {
+   "doc_orientation": 0.171,
+   "doc_unwarping": 6.302,
+   "text_detection": 75.211,
+   "text_recognition": 69.307,
+   "textline_orientation": 13.376
+  },
+  "engine_init_s": 54.712,
+  "ts": "2026-10-23 09:47:27",
+  "regions": 50,
+  "avg_conf": 0.9749,
+  "chars": 323,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70 g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Adaed Sugars (g)\n1.1\n0.8\n-\nTotal Fat ()\n12.5\n8.8\n13%\n-Saturated Fat() (n)\n6.2\n5.8\n29%\n-Trans Fat (g) (nt more than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\n\"Iron (mg)\n6.90\n4.83\n16%",
+  "repeat": 1
+ },
+ {
+  "image": "screenshot",
+  "image_file": "83237a9478_Screenshot_2026-10-07_205926.png",
+  "config": "baseline",
+  "config_kwargs": {},
+  "orig_size": [
+   493,
+   1035
+  ],
+  "working_size": [
+   600,
+   1259
+  ],
+  "preprocess_s": 0.396,
+  "predict_s": 92.39,
+  "stages_s": {
+   "doc_orientation": 0.214,
+   "doc_unwarping": 5.568,
+   "text_detection": 44.459,
+   "text_recognition": 37.02,
+   "textline_orientation": 4.712
+  },
+  "engine_init_s": 54.712,
+  "ts": "2026-10-23 09:49:00",
+  "regions": 18,
+  "avg_conf": 0.9921,
+  "chars": 183,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g 66 g glucides 27 g dont sucres 5, 2g fibres alimentaires 7, 6g prot\u00e9ines sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\n66 g\nGlucides\n27 g\ndont sucres\n5,2g\nFibres alimentaires\n7,6g\nProt\u00e9ines\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "no_doc_notl",
+  "config_kwargs": {
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.693,
+  "predict_s": 83.28,
+  "stages_s": {
+   "text_detection": 46.622,
+   "text_recognition": 36.523
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 09:56:54",
+  "regions": 18,
+  "avg_conf": 0.9928,
+  "chars": 183,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g -dont sucres 27 g fibres alimentaires 5, 6g prot\u00e9ines sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\n7,6g\nProt\u00e9ines\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "det960_no_doc_notl",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.372,
+  "predict_s": 61.858,
+  "stages_s": {
+   "text_detection": 26.102,
+   "text_recognition": 35.728
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 09:57:57",
+  "regions": 18,
+  "avg_conf": 0.9841,
+  "chars": 184,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g -dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66 g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "det1200_no_doc_notl",
+  "config_kwargs": {
+   "text_det_limit_side_len": 1200,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.122,
+  "predict_s": 83.86,
+  "stages_s": {
+   "text_detection": 45.427,
+   "text_recognition": 38.405
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 09:59:21",
+  "regions": 18,
+  "avg_conf": 0.9928,
+  "chars": 183,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g -dont sucres 27 g fibres alimentaires 5, 6g prot\u00e9ines sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\n7,6g\nProt\u00e9ines\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "no_doc_notl",
+  "config_kwargs": {
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.79,
+  "predict_s": 140.2,
+  "stages_s": {
+   "text_detection": 75.043,
+   "text_recognition": 65.018
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 10:01:42",
+  "regions": 51,
+  "avg_conf": 0.979,
+  "chars": 327,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "Per\nPer serve\n%GDA#\nNUTRITION\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Adaed Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\nSaturated Fat( ()\n6.2\n5.8\n29%\n-Trans Fat () (not moore than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\nIron (mg)\n6.90\n4.83\n16%\ne below",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "det960_no_doc_notl",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.618,
+  "predict_s": 88.9,
+  "stages_s": {
+   "text_detection": 21.256,
+   "text_recognition": 67.581
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 10:03:12",
+  "regions": 52,
+  "avg_conf": 0.9801,
+  "chars": 335,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Added Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fat()(n)\n6.2\n5.8\n29%\n-Trans Fat (g) (not moore than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\nTron (mg)\n6.90\n4.83\n16%\n#Lets\ne below",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "det1200_no_doc_notl",
+  "config_kwargs": {
+   "text_det_limit_side_len": 1200,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.349,
+  "predict_s": 102.191,
+  "stages_s": {
+   "text_detection": 34.576,
+   "text_recognition": 67.556
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 10:04:54",
+  "regions": 52,
+  "avg_conf": 0.9808,
+  "chars": 333,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Added Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\nSaturated Fat() ()\n6.2\n5.8\n29%\n-Trans Fat () (not moore than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\nIron (mg)\n6.90\n4.83\n16%\n#Lets\ne below",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "no_doc_notl",
+  "config_kwargs": {
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.543,
+  "predict_s": 80.645,
+  "stages_s": {
+   "text_detection": 18.616,
+   "text_recognition": 61.999
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 10:06:16",
+  "regions": 49,
+  "avg_conf": 0.9703,
+  "chars": 403,
+  "nutrition_coverage": "5/10",
+  "nutrition_status": "partial",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "carbohydrates_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION* Per100g\nPer serve/%GDA\" Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugarslg)\n1.8\n1.3\n1%\n-Added Sugarslgl\n1.1\n0.8\n\u4e00\n-Fiber [9)\n2.0\n1.4\n6%\nTotal Fat [g)\n13.5\n9.5\n14%\n-Saturated Fat g)] (ntmore than\n8.2\n5.7\n29%\n-Trans Fat (g) Int more than\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDAper serve\nTron (mg)\n6.90\n4.8\n17%\nGuideline Daily Amounts of an average ad",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "det960_no_doc_notl",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.02,
+  "predict_s": 80.248,
+  "stages_s": {
+   "text_detection": 18.54,
+   "text_recognition": 61.677
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 10:07:36",
+  "regions": 49,
+  "avg_conf": 0.9703,
+  "chars": 403,
+  "nutrition_coverage": "5/10",
+  "nutrition_status": "partial",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "carbohydrates_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION* Per100g\nPer serve/%GDA\" Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugarslg)\n1.8\n1.3\n1%\n-Added Sugarslgl\n1.1\n0.8\n\u4e00\n-Fiber [9)\n2.0\n1.4\n6%\nTotal Fat [g)\n13.5\n9.5\n14%\n-Saturated Fat g)] (ntmore than\n8.2\n5.7\n29%\n-Trans Fat (g) Int more than\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDAper serve\nTron (mg)\n6.90\n4.8\n17%\nGuideline Daily Amounts of an average ad",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "det1200_no_doc_notl",
+  "config_kwargs": {
+   "text_det_limit_side_len": 1200,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.019,
+  "predict_s": 80.464,
+  "stages_s": {
+   "text_detection": 18.931,
+   "text_recognition": 61.507
+  },
+  "engine_init_s": 84.118,
+  "ts": "2026-10-23 10:08:56",
+  "regions": 49,
+  "avg_conf": 0.9703,
+  "chars": 403,
+  "nutrition_coverage": "5/10",
+  "nutrition_status": "partial",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "carbohydrates_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION* Per100g\nPer serve/%GDA\" Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugarslg)\n1.8\n1.3\n1%\n-Added Sugarslgl\n1.1\n0.8\n\u4e00\n-Fiber [9)\n2.0\n1.4\n6%\nTotal Fat [g)\n13.5\n9.5\n14%\n-Saturated Fat g)] (ntmore than\n8.2\n5.7\n29%\n-Trans Fat (g) Int more than\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDAper serve\nTron (mg)\n6.90\n4.8\n17%\nGuideline Daily Amounts of an average ad",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "v4mobile",
+  "engine": "v4mobile",
+  "config_kwargs": {},
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.185,
+  "predict_s": 21.131,
+  "stages_s": {
+   "text_detection": 2.223,
+   "text_recognition": 18.893
+  },
+  "engine_init_s": 24.124,
+  "ts": "2026-10-23 10:12:42",
+  "regions": 18,
+  "avg_conf": 0.9501,
+  "chars": 180,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g 27 g -dont sucres fibres alimentaires 5, 6g proteines sel 0.49 g",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRTIONNELLES MOYENNES\nPour 100 g\nEnergie\n1996kJ/476kca\nMatieres grasses\n19g\ndont acides gras satures\n6,3g\nGlucides\n66g\n27 g\n-dont sucres\nFibres alimentaires\n5,2g\n7,6g\nProteines\nSel\n0.49 g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "v4mobile",
+  "engine": "v4mobile",
+  "config_kwargs": {},
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.388,
+  "predict_s": 30.791,
+  "stages_s": {
+   "text_detection": 1.748,
+   "text_recognition": 29.007
+  },
+  "engine_init_s": 24.124,
+  "ts": "2026-10-23 10:13:13",
+  "regions": 43,
+  "avg_conf": 0.949,
+  "chars": 323,
+  "nutrition_coverage": "6/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer Per serve%GDA#\nINFORMATION\n100g70g Per serve\nEnergy (kcal)\n384269\n9 13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\nTotal ugars (g)\n1.8\n1.3\n1%\n-Added Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\nSaturated Fatg not morethan\n0.2\n5.8\n29%\nTrans Fat g)not more than\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\n6.904.8316%\nIron (mg",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "v4mobile",
+  "engine": "v4mobile",
+  "config_kwargs": {},
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.126,
+  "predict_s": 37.19,
+  "stages_s": {
+   "text_detection": 1.531,
+   "text_recognition": 35.634
+  },
+  "engine_init_s": 24.124,
+  "ts": "2026-10-23 10:13:50",
+  "regions": 48,
+  "avg_conf": 0.9294,
+  "chars": 389,
+  "nutrition_coverage": "4/10",
+  "nutrition_status": "partial",
+  "nutrition_fields": [
+   "carbohydrates_g",
+   "fiber_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "fat",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is70g\nNUTRITION INFORMATIONPer 100g\nPer serve%GDAPer sere\nEnergy kcal)\n389\n272\n14%\nProtein(g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugarsig\n1.8\n1.3\n1%\n-AddedSugarsig\n1.1\n0.8\n-\n-Fiber(g)\n2.0\n1.4\n6%\nTotal Fat (g\n13.5\n9.5\n14%\nSaturated a (g) Inot more than\n8.2\n5.7\n29%\n-Trans Fa (g (not more tnan\n0.13\n0.09\n-\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA perserve\n\"Iron (mg)\n6.904.8\n17%\n#Guideine Daily Amounts of an averane ad",
+  "repeat": 1
+ },
+ {
+  "image": "ingredients",
+  "image_file": "4014400925319_ingredients.jpg",
+  "config": "v4mobile",
+  "engine": "v4mobile",
+  "config_kwargs": {},
+  "orig_size": [
+   366,
+   400
+  ],
+  "working_size": [
+   600,
+   655
+  ],
+  "preprocess_s": 0.363,
+  "predict_s": 54.659,
+  "stages_s": {
+   "text_detection": 1.585,
+   "text_recognition": 53.05
+  },
+  "engine_init_s": 24.124,
+  "ts": "2026-10-23 10:14:45",
+  "regions": 19,
+  "avg_conf": 0.9211,
+  "chars": 1270,
+  "nutrition_coverage": "0/10",
+  "nutrition_status": "empty",
+  "nutrition_fields": [],
+  "ingredient_status": "section_found",
+  "ingredients": "zucker, mais glukosesirup, butterreinfett, sahne (6, kondensierte submolke, butter salz.rohrzuckersirup, sonnenblumenol, emulgator lecithine (soja).aroma kann auch anteile von haselnuss, mandel, mais siropde glucose, beurre concentre creme (6, lactoserum concentre, beurresel, sirop de sucre de canne, huile de tournesol, emulsifant lecithines (sojaarome, peut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de ble malgre notre extreme vigilance, popcon with caramel coating (74%.ingredients: sugar, popped maize, see ingredients in bold may also contain hazelnuts, almonds, other nuts and wheat, warning: may contain the occasional unpopped kernel, ondanks de grootste zorgvuldigheid",
+  "allergens": "milk, nut, tree nut, wheat",
+  "e_numbers": "",
+  "text": "Popcorn mit SahneKaramell-Uberzug74%.Zutaten:Zucker,Mais\nGlukosesirup,Butterreinfett,Sahne (6,7%),kondensierte SuBmolke,Butter\nSalz.Rohrzuckersirup,Sonnenblumenol,Emulgator Lecithine (Soja).Aroma\nKann auch Anteile von Haselnuss, Mandel, anderen Nussen und Weizen enthalten\nTrotz groBter Sorgfalt konnen nicht aufgepoppte Maiskorner oder Teile von Maiskomen\nenthaiten sein.Wir bitten um lhr Verstandnis\nPop-con enrobe de caramel cremeux (74%).Ingredients: sucre,mais siropde\nglucose,beurre concentre creme (6,7%),lactoserum concentre,beurresel,sirop de\nsucre de canne,huile de tournesol,emulsifant lecithines (sojaarome.\nPeut aussi contenir des traces de noisettes, d'amandes,d'autres noix ou de ble\nMalgre notre extreme vigilance,la presence de grains de mais ou d'eclats de grains de\nmais non souffles nest pas entierement a exclure.Merci de votre comprehension.\nPopcon with caramel coating (74%.Ingredients:sugar, popped maize,glucose\nsyrupbutterfat milkcream milk (6.7%).condensed whey milkbutter milk.sat\nFor allergens,see ingredients in bold\nMay also contain hazelnuts,almonds, other nuts and wheat.\nWarning: May contain the occasional unpopped kernel.\nOndanks de grootste zorgvuldigheid, kunnen niet gepofte maiskorrels of delen van maiskorrels\naanwezig zijn.Wij vragen om uw begrip",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "hybrid_fast",
+  "engine": "hybrid_fast",
+  "config_kwargs": {},
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.022,
+  "predict_s": 40.438,
+  "stages_s": {
+   "text_detection": 3.438,
+   "text_recognition": 36.979
+  },
+  "engine_init_s": 4.651,
+  "ts": "2026-10-23 10:18:12",
+  "regions": 18,
+  "avg_conf": 0.994,
+  "chars": 183,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g -dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996kJ/476kcal\nMati\u00e8res grasses\n19g\n- dont acides gras satur\u00e9s\n6,3g\nGlucides\n66g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "hybrid_tl",
+  "engine": "hybrid_tl",
+  "config_kwargs": {},
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.116,
+  "predict_s": 48.218,
+  "stages_s": {
+   "text_detection": 4.135,
+   "text_recognition": 38.318,
+   "textline_orientation": 5.743
+  },
+  "engine_init_s": 6.596,
+  "ts": "2026-10-23 10:19:07",
+  "regions": 18,
+  "avg_conf": 0.994,
+  "chars": 183,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g -dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996kJ/476kcal\nMati\u00e8res grasses\n19g\n- dont acides gras satur\u00e9s\n6,3g\nGlucides\n66g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "v5mixed",
+  "engine": "v5mixed",
+  "config_kwargs": {},
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.033,
+  "predict_s": 76.365,
+  "stages_s": {
+   "text_detection": 59.279,
+   "text_recognition": 16.886
+  },
+  "engine_init_s": 31.895,
+  "ts": "2026-10-23 10:20:55",
+  "regions": 18,
+  "avg_conf": 0.9585,
+  "chars": 189,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g - dont sucres 27 g fibres alimentaires 5.2g 7, 6g prot\u00e9ines 0, 49 g sel",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ / 476 kcal\nMati\u00e8res grasses\n19 g\ndont acides gras satures\n6,3g\nGlucides\n66 g\n- dont sucres\n27 g\nFibres alimentaires\n5.2g\n7,6g\nProt\u00e9ines\n0,49 g\nSel",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "hybrid_fast",
+  "engine": "hybrid_fast",
+  "config_kwargs": {},
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.541,
+  "predict_s": 65.018,
+  "stages_s": {
+   "text_detection": 4.856,
+   "text_recognition": 60.112
+  },
+  "engine_init_s": 4.651,
+  "ts": "2026-10-23 10:22:01",
+  "regions": 49,
+  "avg_conf": 0.9804,
+  "chars": 329,
+  "nutrition_coverage": "7/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "Per Per serve\nNUTRITION\nL%GDA#\nINFORMATION\n100g\n(70g)\nPerserve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\nTotal Sugars (g)\n1.8\n1.3\n1%\n-Adaed Sugars (g)\n1.1\n0.8\nTotal Fat (g)\n12.5\n8.8\n13%\nSaturated Fat(g)(northan\n6.2\n5.8\n29%\nTrans Fat (g) (not more than)\n0.13\n0.10\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nperserve\nIron (mg\n6.90\n4.83\n16%\nIFI\nbelow",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "hybrid_tl",
+  "engine": "hybrid_tl",
+  "config_kwargs": {},
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.335,
+  "predict_s": 76.56,
+  "stages_s": {
+   "text_detection": 4.944,
+   "text_recognition": 59.835,
+   "textline_orientation": 11.742
+  },
+  "engine_init_s": 6.596,
+  "ts": "2026-10-23 10:23:18",
+  "regions": 49,
+  "avg_conf": 0.9804,
+  "chars": 329,
+  "nutrition_coverage": "7/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "Per Per serve\nNUTRITION\nL%GDA#\nINFORMATION\n100g\n(70g)\nPerserve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\nTotal Sugars (g)\n1.8\n1.3\n1%\n-Adaed Sugars (g)\n1.1\n0.8\nTotal Fat (g)\n12.5\n8.8\n13%\nSaturated Fat(g)(northan\n6.2\n5.8\n29%\nTrans Fat (g) (not more than)\n0.13\n0.10\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nperserve\nIron (mg\n6.90\n4.83\n16%\nIFI\nbelow",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "v5mixed",
+  "engine": "v5mixed",
+  "config_kwargs": {},
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.666,
+  "predict_s": 72.293,
+  "stages_s": {
+   "text_detection": 37.501,
+   "text_recognition": 34.742
+  },
+  "engine_init_s": 31.895,
+  "ts": "2026-10-23 10:24:31",
+  "regions": 52,
+  "avg_conf": 0.9444,
+  "chars": 334,
+  "nutrition_coverage": "7/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar, fat",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\n|Per serve\n%GDA#\nINFORMATION\n100 g\n(70 g)\nPer serve\nEnergy (kca)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Adied Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fa( te han)\n5.8\n29%\n-rans Fat (n (ntt more than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\"\nper serve\nTron (mg)\n6.90\n4.83\n16%\nH\nets\ne below",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "hybrid_fast",
+  "engine": "hybrid_fast",
+  "config_kwargs": {},
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.511,
+  "predict_s": 66.654,
+  "stages_s": {
+   "text_detection": 1.668,
+   "text_recognition": 64.962
+  },
+  "engine_init_s": 4.651,
+  "ts": "2026-10-23 10:25:38",
+  "regions": 48,
+  "avg_conf": 0.9626,
+  "chars": 408,
+  "nutrition_coverage": "7/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION*Per 100g\nPer serve/%GDA*Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars(g)\n1.8\n1.3\n1%\n-Added Sugarslgl\n1.1\n0.8\n\u4e00\n-Fiber (g9)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\n-Saturated Fat (gl Inot more than\n8.2\n5.7\n29%\n-Trans Ft (g) Inot more than)\n0.13\n0.09\n\u4e8c\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA-perserve\nIron (mg)\n6.90 4.8\n17%\n#Guideline Daily Amounts of an average ad",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "hybrid_tl",
+  "engine": "hybrid_tl",
+  "config_kwargs": {},
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.016,
+  "predict_s": 76.711,
+  "stages_s": {
+   "text_detection": 1.482,
+   "text_recognition": 64.179,
+   "textline_orientation": 11.023
+  },
+  "engine_init_s": 6.596,
+  "ts": "2026-10-23 10:26:55",
+  "regions": 48,
+  "avg_conf": 0.9626,
+  "chars": 408,
+  "nutrition_coverage": "7/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION*Per 100g\nPer serve/%GDA*Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars(g)\n1.8\n1.3\n1%\n-Added Sugarslgl\n1.1\n0.8\n\u4e00\n-Fiber (g9)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\n-Saturated Fat (gl Inot more than\n8.2\n5.7\n29%\n-Trans Ft (g) Inot more than)\n0.13\n0.09\n\u4e8c\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA-perserve\nIron (mg)\n6.90 4.8\n17%\n#Guideline Daily Amounts of an average ad",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "v5mixed",
+  "engine": "v5mixed",
+  "config_kwargs": {},
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.023,
+  "predict_s": 65.439,
+  "stages_s": {
+   "text_detection": 33.275,
+   "text_recognition": 32.14
+  },
+  "engine_init_s": 31.895,
+  "ts": "2026-10-23 10:28:01",
+  "regions": 49,
+  "avg_conf": 0.9381,
+  "chars": 364,
+  "nutrition_coverage": "5/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITION INFORMATION Per 100\nPer serve\n%GDA' Per serve\nEnergy lkcal\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total  Sugars(g)\n1.8\n1.3\n1%\n-Added Suugarslg)\n1.1\n0.8\n-Fiber (g)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\n-Saturated (a () t more than)\n8.2\n5.7\n29%\n-Trans Fat nt more than)\n0.13\n0.09\n-\nSodium mg)\n1028.3\n719.8\n30%\n%RDAper sene\nTron(mg)\n6.90\n4.8\n17%\nGdene ait v",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.622,
+  "predict_s": 71.021,
+  "stages_s": {
+   "text_detection": 28.394,
+   "text_recognition": 37.264,
+   "textline_orientation": 5.262
+  },
+  "engine_init_s": 75.021,
+  "ts": "2026-10-23 10:33:15",
+  "regions": 18,
+  "avg_conf": 0.9841,
+  "chars": 184,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g -dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66 g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.45,
+  "predict_s": 110.405,
+  "stages_s": {
+   "text_detection": 26.844,
+   "text_recognition": 68.996,
+   "textline_orientation": 14.488
+  },
+  "engine_init_s": 75.021,
+  "ts": "2026-10-23 10:35:05",
+  "regions": 52,
+  "avg_conf": 0.9801,
+  "chars": 335,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Added Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fat()(n)\n6.2\n5.8\n29%\n-Trans Fat (g) (not moore than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\nTron (mg)\n6.90\n4.83\n16%\n#Lets\ne below",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.64,
+  "predict_s": 92.293,
+  "stages_s": {
+   "text_detection": 18.362,
+   "text_recognition": 62.424,
+   "textline_orientation": 11.476
+  },
+  "engine_init_s": 75.021,
+  "ts": "2026-10-23 10:36:39",
+  "regions": 49,
+  "avg_conf": 0.9703,
+  "chars": 403,
+  "nutrition_coverage": "5/10",
+  "nutrition_status": "partial",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "carbohydrates_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION* Per100g\nPer serve/%GDA\" Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugarslg)\n1.8\n1.3\n1%\n-Added Sugarslgl\n1.1\n0.8\n\u4e00\n-Fiber [9)\n2.0\n1.4\n6%\nTotal Fat [g)\n13.5\n9.5\n14%\n-Saturated Fat g)] (ntmore than\n8.2\n5.7\n29%\n-Trans Fat (g) Int more than\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDAper serve\nTron (mg)\n6.90\n4.8\n17%\nGuideline Daily Amounts of an average ad",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.087,
+  "predict_s": 57.387,
+  "stages_s": {
+   "text_detection": 21.592,
+   "text_recognition": 30.825,
+   "textline_orientation": 4.949
+  },
+  "engine_init_s": 46.954,
+  "ts": "2026-10-23 10:38:32",
+  "regions": 18,
+  "avg_conf": 0.9841,
+  "chars": 184,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g -dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66 g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.615,
+  "predict_s": 101.167,
+  "stages_s": {
+   "text_detection": 23.614,
+   "text_recognition": 64.94,
+   "textline_orientation": 12.544
+  },
+  "engine_init_s": 46.954,
+  "ts": "2026-10-23 10:40:14",
+  "regions": 52,
+  "avg_conf": 0.9801,
+  "chars": 335,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Added Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fat()(n)\n6.2\n5.8\n29%\n-Trans Fat (g) (not moore than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\nTron (mg)\n6.90\n4.83\n16%\n#Lets\ne below",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.131,
+  "predict_s": 55.289,
+  "stages_s": {
+   "text_detection": 21.231,
+   "text_recognition": 29.971,
+   "textline_orientation": 4.067
+  },
+  "engine_init_s": 38.367,
+  "ts": "2026-10-23 10:41:50",
+  "regions": 18,
+  "avg_conf": 0.9841,
+  "chars": 184,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g -dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66 g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "prod_doc",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.022,
+  "predict_s": 59.36,
+  "stages_s": {
+   "doc_orientation": 0.308,
+   "doc_unwarping": 5.315,
+   "text_detection": 20.896,
+   "text_recognition": 32.599
+  },
+  "engine_init_s": 23.476,
+  "ts": "2026-10-23 10:48:21",
+  "regions": 18,
+  "avg_conf": 0.9879,
+  "chars": 183,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g 27 g dont sucres fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66 g\n27 g\ndont sucres\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "prod_doc",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.444,
+  "predict_s": 89.175,
+  "stages_s": {
+   "doc_orientation": 0.155,
+   "doc_unwarping": 4.38,
+   "text_detection": 19.82,
+   "text_recognition": 63.888
+  },
+  "engine_init_s": 23.476,
+  "ts": "2026-10-23 10:49:51",
+  "regions": 52,
+  "avg_conf": 0.9645,
+  "chars": 322,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.8\n1.3\n1%\n-Added Sugars (g))\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fat((mo)\n6.2\n5.8\n29%\n-Trans Fat (g)(nt morethan)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\n\"Iron (mg)\n6.90\n4.83\n16%\n\u5c71\n#",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "prod_doc",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": false
+  },
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.459,
+  "predict_s": 90.224,
+  "stages_s": {
+   "doc_orientation": 0.125,
+   "doc_unwarping": 4.332,
+   "text_detection": 18.044,
+   "text_recognition": 67.397
+  },
+  "engine_init_s": 23.476,
+  "ts": "2026-10-23 10:51:22",
+  "regions": 48,
+  "avg_conf": 0.9847,
+  "chars": 408,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION*Per 100g\nPer serve/%GDA*Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars(g)\n1.8\n1.3\n1%\n-Added Sugarslg)\n1.1\n0.8\n-Fiber (g)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\n-Saturated Fat (g (not more than)\n8.2\n5.7\n29%\n-Trans Fat (g) (not more than)\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA per serve\nIron (mg)\n6.90\n4.8\n17%\n#Guideline Daily Amounts of an average adu",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.028,
+  "predict_s": 56.496,
+  "stages_s": {
+   "text_detection": 21.32,
+   "text_recognition": 30.508,
+   "textline_orientation": 4.651
+  },
+  "engine_init_s": 22.519,
+  "ts": "2026-10-23 10:52:42",
+  "regions": 18,
+  "avg_conf": 0.9841,
+  "chars": 184,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g -dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66 g\n-dont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "prod_v6",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": false,
+   "use_doc_unwarping": false,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.318,
+  "predict_s": 97.044,
+  "stages_s": {
+   "text_detection": 20.382,
+   "text_recognition": 64.415,
+   "textline_orientation": 12.184
+  },
+  "engine_init_s": 22.519,
+  "ts": "2026-10-23 10:54:20",
+  "regions": 52,
+  "avg_conf": 0.9801,
+  "chars": 335,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.81\n1.3\n1%\n-Added Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fat()(n)\n6.2\n5.8\n29%\n-Trans Fat (g) (not moore than)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\nTron (mg)\n6.90\n4.83\n16%\n#Lets\ne below",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "prod_full",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.023,
+  "predict_s": 73.938,
+  "stages_s": {
+   "doc_orientation": 0.234,
+   "doc_unwarping": 9.059,
+   "text_detection": 27.375,
+   "text_recognition": 32.689,
+   "textline_orientation": 4.317
+  },
+  "engine_init_s": 22.783,
+  "ts": "2026-10-23 10:59:14",
+  "regions": 18,
+  "avg_conf": 0.9879,
+  "chars": 183,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66 g 27 g dont sucres fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996 kJ/476 kcal\nMati\u00e8res grasses\n19g\ndont acides gras satur\u00e9s\n6,3g\nGlucides\n66 g\n27 g\ndont sucres\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "prod_full",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.683,
+  "predict_s": 109.585,
+  "stages_s": {
+   "doc_orientation": 0.136,
+   "doc_unwarping": 4.493,
+   "text_detection": 19.593,
+   "text_recognition": 72.27,
+   "textline_orientation": 11.982
+  },
+  "engine_init_s": 22.783,
+  "ts": "2026-10-23 11:01:05",
+  "regions": 52,
+  "avg_conf": 0.9645,
+  "chars": 322,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.8\n1.3\n1%\n-Added Sugars (g))\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fat((mo)\n6.2\n5.8\n29%\n-Trans Fat (g)(nt morethan)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\n\"Iron (mg)\n6.90\n4.83\n16%\n\u5c71\n#",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "prod_full",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.455,
+  "predict_s": 100.264,
+  "stages_s": {
+   "doc_orientation": 0.13,
+   "doc_unwarping": 4.375,
+   "text_detection": 17.833,
+   "text_recognition": 66.769,
+   "textline_orientation": 10.666
+  },
+  "engine_init_s": 22.783,
+  "ts": "2026-10-23 11:02:46",
+  "regions": 48,
+  "avg_conf": 0.9847,
+  "chars": 408,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION*Per 100g\nPer serve/%GDA*Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars(g)\n1.8\n1.3\n1%\n-Added Sugarslg)\n1.1\n0.8\n-Fiber (g)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\n-Saturated Fat (g (not more than)\n8.2\n5.7\n29%\n-Trans Fat (g) (not more than)\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA per serve\nIron (mg)\n6.90\n4.8\n17%\n#Guideline Daily Amounts of an average adu",
+  "repeat": 1
+ },
+ {
+  "image": "ingredients",
+  "image_file": "4014400925319_ingredients.jpg",
+  "config": "prod_full",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 960,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   366,
+   400
+  ],
+  "working_size": [
+   600,
+   655
+  ],
+  "preprocess_s": 0.384,
+  "predict_s": 149.383,
+  "stages_s": {
+   "doc_orientation": 0.172,
+   "doc_unwarping": 7.13,
+   "text_detection": 20.014,
+   "text_recognition": 116.6,
+   "textline_orientation": 5.256
+  },
+  "engine_init_s": 22.783,
+  "ts": "2026-10-23 11:05:15",
+  "regions": 24,
+  "avg_conf": 0.9773,
+  "chars": 1695,
+  "nutrition_coverage": "0/10",
+  "nutrition_status": "empty",
+  "nutrition_fields": [],
+  "ingredient_status": "section_found",
+  "ingredients": "zucker, mais glukosesirup, butterreinfett, sahne (6, kondensierte s\u00fc\u00dfmolke, butter, salz, rohrzuckersirup, sonnenblumen\u00f6l, emulgator lecithine (soja, aroma, kann auch anteile von haselnuss, mandel, anderen n\u00fcssen und weizen enthalten, wir bitten um ihr verst\u00e4ndnis, pop-corn enrob\u00e9 de caramel cr\u00e9meux (74, ingr\u00e9dients: sucre, mais, sirop de glucose, beurre concentr\u00e9, cr\u00e8me (6, lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de sucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja, ar\u00f4me, peut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9, malgr\u00e9 notre extr\u00eame vigilance, merci de votre compr\u00e9hension, popcorn with caramel coating (74, popped maize, glucose syrup, butterfat (milk, cream (milk) (6.7, condensed whey (milk, butter (milk, sait partially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings, for allergens, see ingredients in bold, may also contain hazelnuts, almonds, other nuts and wheat, warning: may contain the occasional unpopped kernel, popcorn omhuld met een caramel-room-laag (74, mais glucosestroop, botervet, room (6, gecondenseerde wei, boter, zout, rietsuikerstroo zonnebloemolie, emulgator: lecithinen (soja, kan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten, ondanks de grootste zorgvuldigheid, kunnen niet gepofte maiskorrels of delen van maiskorrels aanwezigziin v, sugar",
+  "allergens": "milk, nut, soya, tree nut, wheat",
+  "e_numbers": "",
+  "text": "Popcorn mit Sahne-Karamell-Uberzug (74%). Zutaten: Zucker, Mais\nGlukosesirup, Butterreinfett, Sahne (6,7 %), kondensierte S\u00fc\u00dfmolke, Butter.\nSalz, Rohrzuckersirup, Sonnenblumen\u00f6l, Emulgator Lecithine (Soja), Aroma.\nKann auch Anteile von Haselnuss, Mandel, anderen N\u00fcssen und Weizen enthalten.\nTrotz gr\u00f6\u00dfter Sorgfalt k\u00f6nnen nicht aufgepoppte Maisk\u00f6rner oder Teile von Maisk\u00f6rmem\nenthalten sein. Wir bitten um Ihr Verst\u00e4ndnis.\nPop-corn enrob\u00e9 de caramel cr\u00e9meux (74 %). Ingr\u00e9dients: sucre, mais, sirop de\nglucose, beurre concentr\u00e9, cr\u00e8me (6,7 %), lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de\nsucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja), ar\u00f4me.\nPeut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9.\nMalgr\u00e9 notre extr\u00eame vigilance, la pr\u00e9sence de grains de mais ou d'\u00e9clats de grains de\nmais non souffl\u00e9s n'est pas enti\u00e9rement \u00e0 exclure. Merci de votre compr\u00e9hension.\nPopcorn with caramel coating (74 %). Ingredients: sugar, popped maize, glucose\nsyrup, butterfat (milk), cream (milk) (6.7 %), condensed whey (milk), butter (milk), sait\npartially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings.\nFor allergens, see ingredients in bold.\nMay also contain hazelnuts, almonds, other nuts and wheat.\nWarning: May contain the occasional unpopped kernel.\nPopcorn omhuld met een caramel-room-laag (74 %). Ingredienten: suiker, mais\nglucosestroop, botervet, room (6,7%), gecondenseerde wei, boter, zout, rietsuikerstroo\nzonnebloemolie, emulgator: lecithinen (soja), aroma.\nKan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten.\nOndanks de grootste zorgvuldigheid, kunnen niet gepofte maiskorrels of delen van maiskorrels\naanwezigziin V",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "hybrid_doc",
+  "engine": "hybriddoc",
+  "config_kwargs": {},
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.362,
+  "predict_s": 46.241,
+  "stages_s": {
+   "doc_orientation": 0.33,
+   "doc_unwarping": 4.684,
+   "text_detection": 3.697,
+   "text_recognition": 37.126
+  },
+  "engine_init_s": 5.085,
+  "ts": "2026-10-23 11:06:57",
+  "regions": 18,
+  "avg_conf": 0.9871,
+  "chars": 182,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g -dontsucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996kJ/476kcal\nMatieres grasses\n19g\n- dont acides gras satur\u00e9s\n6,3g\nGlucides\n66g\n-dontsucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "hybrid_doc",
+  "engine": "hybriddoc",
+  "config_kwargs": {},
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.661,
+  "predict_s": 72.764,
+  "stages_s": {
+   "doc_orientation": 0.128,
+   "doc_unwarping": 4.806,
+   "text_detection": 5.19,
+   "text_recognition": 61.442
+  },
+  "engine_init_s": 5.085,
+  "ts": "2026-10-23 11:08:11",
+  "regions": 47,
+  "avg_conf": 0.9742,
+  "chars": 322,
+  "nutrition_coverage": "7/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer Per serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.8 1.3\n1%\n-Adaed Sugars (g)\n1.1\n0.8\nTotal Fat (g)\n12.5\n8.8\n13%\nSaturatedFat(g)(nmorthan\n6.2\n5.8\n29%\nTrans Fat (g)(not more than\n0.13\n0.10\n\u4e00\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nperserve\nIron (mg\n6.90\n4.83\n16%",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "hybrid_doc",
+  "engine": "hybriddoc",
+  "config_kwargs": {},
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.178,
+  "predict_s": 72.504,
+  "stages_s": {
+   "doc_orientation": 0.151,
+   "doc_unwarping": 4.522,
+   "text_detection": 1.844,
+   "text_recognition": 65.618
+  },
+  "engine_init_s": 5.085,
+  "ts": "2026-10-23 11:09:23",
+  "regions": 50,
+  "avg_conf": 0.9725,
+  "chars": 407,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION*Per 100g|\n1\nPer serve/%GDA* Per serve\nEnergy(kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars(g)\n1.8\n1.3\n1%\n-Added Sugarslg)\n1.1\n0.8\n\u4e00\n-Fiber (g)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\nSaturated Fat (g) (not more than\n8.2\n5.7\n29%\nTrans Fat (g) (not more than)\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA-perserve\nIron (mg)\n6.90\n4.8\n17%\n#Guideline Daily Amounts of an average ad",
+  "repeat": 1
+ },
+ {
+  "image": "ingredients",
+  "image_file": "4014400925319_ingredients.jpg",
+  "config": "hybrid_doc",
+  "engine": "hybriddoc",
+  "config_kwargs": {},
+  "orig_size": [
+   366,
+   400
+  ],
+  "working_size": [
+   600,
+   655
+  ],
+  "preprocess_s": 0.374,
+  "predict_s": 109.767,
+  "stages_s": {
+   "doc_orientation": 0.144,
+   "doc_unwarping": 4.124,
+   "text_detection": 1.757,
+   "text_recognition": 103.576
+  },
+  "engine_init_s": 5.085,
+  "ts": "2026-10-23 11:11:13",
+  "regions": 22,
+  "avg_conf": 0.9846,
+  "chars": 1583,
+  "nutrition_coverage": "0/10",
+  "nutrition_status": "empty",
+  "nutrition_fields": [],
+  "ingredient_status": "section_found",
+  "ingredients": "zucker, mais glukosesirup, butterreinfett, sahne (6, kondensierte s\u00fc\u00dfmolke, butter, salz, rohrzuckersirup, sonnenblumen\u00f6l, emulgator lecithine (soja, aroma kann auch anteile von haselnuss, mandel, wir bitten um ihr verst\u00e4ndnis, pop-corn enrob\u00e9 de caramel cr\u00e9meux (74, ingr\u00e9dients: sucre, mais, sirop de glucose, beurre concentr\u00e9, cr\u00e8me (6, lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de sucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja, ar\u00f4me, peut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9 malgr\u00e9 notre extr\u00e8me vigilance, merci de votre compr\u00e9hension, popcorn with caramel coating (74, popped maize, glucose syrup, butterfat (milk, cream (milk) (6.7, condensed whey (milk, butter (milk, salt partially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings, for allergens, see ingredients in bold may also contain hazelnuts, almonds, other nuts and wheat, warning: may contain the occasional unpopped kernel, popcorn omhuld met een caramel-room-laag (74, mais lucosestroop, botervet, room (6, gecondenseerde wei, boter, zout, rietsuikerstroo zonnebloemolie, emulgator: lecithinen (soja, aroma, kan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten, sugar",
+  "allergens": "milk, nut, soya, tree nut, wheat",
+  "e_numbers": "",
+  "text": "Popcorn mit Sahne-Karamell-Uberzug (74%). Zutaten: Zucker,Mais\nGlukosesirup, Butterreinfett, Sahne (6,7 %), kondensierte S\u00fc\u00dfmolke, Butter,\nSalz, Rohrzuckersirup, Sonnenblumen\u00f6l, Emulgator Lecithine (Soja), Aroma\nKann auch Anteile von Haselnuss, Mandel, anderen N\u00fcssen und Weizen enthalten\nTrotz gr\u00f6\u00dfter Sorgfalt k\u00f6nnen nicht aufgepoppte Maisk\u00f6rner oder Teile von Maisk\u00f6rmen\nenthalten sein. Wir bitten um Ihr Verst\u00e4ndnis.\nPop-corn enrob\u00e9 de caramel cr\u00e9meux (74 %). Ingr\u00e9dients: sucre, mais, sirop de\nglucose, beurre concentr\u00e9, cr\u00e8me (6,7 %), lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de\nsucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja), ar\u00f4me.\nPeut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9\nMalgr\u00e9 notre extr\u00e8me vigilance, la pr\u00e9sence de grains de mais ou d'\u00e9clats de grains de\nmais non souffl\u00e9s n'est pas entierement \u00e0 exclure. Merci de votre compr\u00e9hension.\nPopcorn with caramel coating (74 %). Ingredients: sugar, popped maize, glucose\nsyrup, butterfat (milk), cream (milk) (6.7 %), condensed whey (milk), butter (milk), salt\npartially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings.\nFor allergens, see ingredients in bold\nMay also contain hazelnuts, almonds, other nuts and wheat.\nWarning: May contain the occasional unpopped kernel.\nPopcorn omhuld met een caramel-room-laag (74 %). Ingredienten: suiker, mais\nlucosestroop, botervet, room (6,7%), gecondenseerde wei, boter, zout, rietsuikerstroo\nzonnebloemolie, emulgator: lecithinen (soja), aroma.\nKan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten.",
+  "repeat": 1
+ },
+ {
+  "image": "small",
+  "image_file": "3229820100234_nutrition.jpg",
+  "config": "prod_v1200",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 1200,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   191,
+   400
+  ],
+  "working_size": [
+   573,
+   1200
+  ],
+  "preprocess_s": 0.023,
+  "predict_s": 78.67,
+  "stages_s": {
+   "doc_orientation": 0.207,
+   "doc_unwarping": 4.613,
+   "text_detection": 34.353,
+   "text_recognition": 34.383,
+   "textline_orientation": 4.847
+  },
+  "engine_init_s": 22.748,
+  "ts": "2026-10-23 11:17:38",
+  "regions": 18,
+  "avg_conf": 0.9919,
+  "chars": 183,
+  "nutrition_coverage": "9/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "salt_g"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "3g glucides 66g dont sucres 27 g fibres alimentaires 5, 2g prot\u00e9ines 7, 6g sel 0",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "VALEURS NUTRITIONNELLES MOYENNES\nPour 100 g\n\u00c9nergie\n1996kJ/476 kcal\nMati\u00e8res grasses\n19g\n- dont acides gras satur\u00e9s\n6,3g\nGlucides\n66g\ndont sucres\n27 g\nFibres alimentaires\n5,2g\nProt\u00e9ines\n7,6g\nSel\n0,49g",
+  "repeat": 1
+ },
+ {
+  "image": "phone",
+  "image_file": "488d4fe47d_1000195944.jpg",
+  "config": "prod_v1200",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 1200,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   4080,
+   1832
+  ],
+  "working_size": [
+   1600,
+   718
+  ],
+  "preprocess_s": 0.31,
+  "predict_s": 115.882,
+  "stages_s": {
+   "doc_orientation": 0.17,
+   "doc_unwarping": 4.744,
+   "text_detection": 33.007,
+   "text_recognition": 65.202,
+   "textline_orientation": 11.771
+  },
+  "engine_init_s": 22.748,
+  "ts": "2026-10-23 11:19:34",
+  "regions": 51,
+  "avg_conf": 0.98,
+  "chars": 326,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "saturated_fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "fallback_scan",
+  "ingredients": "sugar",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "NUTRITION\nPer\nPer serve\n%GDA#\nINFORMATION\n100g\n(70g)\nPer serve\nEnergy (kcal)\n384\n269\n13%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars (g)\n1.8\n1.3\n1%\n-Added Sugars (g)\n1.1\n0.8\n-\nTotal Fat (g)\n12.5\n8.8\n13%\n-Saturated Fat(() (nmon)\n6.2\n5.8\n29%\n-Trans Fat (g)(not morethan)\n0.13\n0.10\n-\nSodium (mg)\n1000.0\n700.0\n29%\n%RDA\nper serve\n\"Tron (mg)\n6.90\n4.83\n16%\n#",
+  "repeat": 1
+ },
+ {
+  "image": "maggie",
+  "image_file": "f57a86f42a_maggie-500x500.webp",
+  "config": "prod_v1200",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 1200,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   500,
+   500
+  ],
+  "working_size": [
+   600,
+   600
+  ],
+  "preprocess_s": 0.358,
+  "predict_s": 106.001,
+  "stages_s": {
+   "doc_orientation": 0.158,
+   "doc_unwarping": 4.6,
+   "text_detection": 21.534,
+   "text_recognition": 67.737,
+   "textline_orientation": 11.565
+  },
+  "engine_init_s": 22.748,
+  "ts": "2026-10-23 11:21:21",
+  "regions": 48,
+  "avg_conf": 0.9847,
+  "chars": 408,
+  "nutrition_coverage": "8/10",
+  "nutrition_status": "success",
+  "nutrition_fields": [
+   "energy_kcal",
+   "energy_kj",
+   "fat_g",
+   "carbohydrates_g",
+   "sugars_g",
+   "fiber_g",
+   "protein_g",
+   "sodium_mg"
+  ],
+  "ingredient_status": "no_section",
+  "ingredients": "No reliable ingredients detected",
+  "allergens": "",
+  "e_numbers": "",
+  "text": "If a serve is 70 g\nNUTRITIONINFORMATION*Per 100g\nPer serve/%GDA*Per serve\nEnergy (kcal)\n389\n272\n14%\nProtein (g)\n8.2\n5.7\n11%\nCarbohydrate (g)\n59.6\n41.7\n16%\n-Total Sugars(g)\n1.8\n1.3\n1%\n-Added Sugarslg)\n1.1\n0.8\n-Fiber (g)\n2.0\n1.4\n6%\nTotal Fat (g)\n13.5\n9.5\n14%\n-Saturated Fat (g (not more than)\n8.2\n5.7\n29%\n-Trans Fat (g) (not more than)\n0.13\n0.09\n\u4e00\nSodium (mg)\n1028.3\n719.8\n30%\n%RDA per serve\nIron (mg)\n6.90\n4.8\n17%\n#Guideline Daily Amounts of an average adu",
+  "repeat": 1
+ },
+ {
+  "image": "ingredients",
+  "image_file": "4014400925319_ingredients.jpg",
+  "config": "prod_v1200",
+  "engine": "v6medium",
+  "config_kwargs": {
+   "text_det_limit_side_len": 1200,
+   "text_det_limit_type": "max",
+   "use_doc_orientation_classify": true,
+   "use_doc_unwarping": true,
+   "use_textline_orientation": true
+  },
+  "orig_size": [
+   366,
+   400
+  ],
+  "working_size": [
+   600,
+   655
+  ],
+  "preprocess_s": 0.014,
+  "predict_s": 156.318,
+  "stages_s": {
+   "doc_orientation": 0.208,
+   "doc_unwarping": 4.856,
+   "text_detection": 24.333,
+   "text_recognition": 119.222,
+   "textline_orientation": 7.427
+  },
+  "engine_init_s": 22.748,
+  "ts": "2026-10-23 11:23:57",
+  "regions": 24,
+  "avg_conf": 0.9773,
+  "chars": 1695,
+  "nutrition_coverage": "0/10",
+  "nutrition_status": "empty",
+  "nutrition_fields": [],
+  "ingredient_status": "section_found",
+  "ingredients": "zucker, mais glukosesirup, butterreinfett, sahne (6, kondensierte s\u00fc\u00dfmolke, butter, salz, rohrzuckersirup, sonnenblumen\u00f6l, emulgator lecithine (soja, aroma, kann auch anteile von haselnuss, mandel, anderen n\u00fcssen und weizen enthalten, wir bitten um ihr verst\u00e4ndnis, pop-corn enrob\u00e9 de caramel cr\u00e9meux (74, ingr\u00e9dients: sucre, mais, sirop de glucose, beurre concentr\u00e9, cr\u00e8me (6, lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de sucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja, ar\u00f4me, peut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9, malgr\u00e9 notre extr\u00eame vigilance, merci de votre compr\u00e9hension, popcorn with caramel coating (74, popped maize, glucose syrup, butterfat (milk, cream (milk) (6.7, condensed whey (milk, butter (milk, sait partially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings, for allergens, see ingredients in bold, may also contain hazelnuts, almonds, other nuts and wheat, warning: may contain the occasional unpopped kernel, popcorn omhuld met een caramel-room-laag (74, mais glucosestroop, botervet, room (6, gecondenseerde wei, boter, zout, rietsuikerstroo zonnebloemolie, emulgator: lecithinen (soja, kan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten, ondanks de grootste zorgvuldigheid, kunnen niet gepofte maiskorrels of delen van maiskorrels aanwezigziin v, sugar",
+  "allergens": "milk, nut, soya, tree nut, wheat",
+  "e_numbers": "",
+  "text": "Popcorn mit Sahne-Karamell-Uberzug (74%). Zutaten: Zucker, Mais\nGlukosesirup, Butterreinfett, Sahne (6,7 %), kondensierte S\u00fc\u00dfmolke, Butter.\nSalz, Rohrzuckersirup, Sonnenblumen\u00f6l, Emulgator Lecithine (Soja), Aroma.\nKann auch Anteile von Haselnuss, Mandel, anderen N\u00fcssen und Weizen enthalten.\nTrotz gr\u00f6\u00dfter Sorgfalt k\u00f6nnen nicht aufgepoppte Maisk\u00f6rner oder Teile von Maisk\u00f6rmem\nenthalten sein. Wir bitten um Ihr Verst\u00e4ndnis.\nPop-corn enrob\u00e9 de caramel cr\u00e9meux (74 %). Ingr\u00e9dients: sucre, mais, sirop de\nglucose, beurre concentr\u00e9, cr\u00e8me (6,7 %), lactos\u00e9rum concentr\u00e9, beurre, sel, sirop de\nsucre de canne, huile de tournesol, \u00e9mulsifiant: l\u00e9cithines (soja), ar\u00f4me.\nPeut aussi contenir des traces de noisettes, d'amandes, d'autres noix ou de bl\u00e9.\nMalgr\u00e9 notre extr\u00eame vigilance, la pr\u00e9sence de grains de mais ou d'\u00e9clats de grains de\nmais non souffl\u00e9s n'est pas enti\u00e9rement \u00e0 exclure. Merci de votre compr\u00e9hension.\nPopcorn with caramel coating (74 %). Ingredients: sugar, popped maize, glucose\nsyrup, butterfat (milk), cream (milk) (6.7 %), condensed whey (milk), butter (milk), sait\npartially inverted refiners syrup, sunflower oil, emulsifier: soya lecithins, flavourings.\nFor allergens, see ingredients in bold.\nMay also contain hazelnuts, almonds, other nuts and wheat.\nWarning: May contain the occasional unpopped kernel.\nPopcorn omhuld met een caramel-room-laag (74 %). Ingredienten: suiker, mais\nglucosestroop, botervet, room (6,7%), gecondenseerde wei, boter, zout, rietsuikerstroo\nzonnebloemolie, emulgator: lecithinen (soja), aroma.\nKan ook sporen van hazelnoot, amandel, andere noten en tarwe bevatten.\nOndanks de grootste zorgvuldigheid, kunnen niet gepofte maiskorrels of delen van maiskorrels\naanwezigziin V",
+  "repeat": 1
+ }
+]

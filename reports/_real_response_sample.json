@@ -1,0 +1,102 @@
+{
+  "comparison": {
+    "agree": true,
+    "explanation": "The rule-based grade is deterministic and reproducible from the published thresholds; the ML grade is learned from rule-generated training data and carries its own confidence.",
+    "message": "Rule-based and ML predictions agree.",
+    "ml_grade": "A",
+    "rule_based_grade": "A"
+  },
+  "grading": {
+    "explanation": "Moderate salt (0.380g); Good protein source (10.0g).",
+    "fields_available": 5,
+    "grade": "A",
+    "methodology": "project-specific rule-based grading (not medically authoritative)",
+    "score": 80,
+    "status": "completed"
+  },
+  "grading_status": "completed",
+  "ingredients": {
+    "additive_count": 0,
+    "additives": [],
+    "allergens": [],
+    "detected": [],
+    "e_numbers": [],
+    "raw": {
+      "additive_count": 0,
+      "allergen_terms": "",
+      "detected_additive_categories": "",
+      "detected_e_numbers": "",
+      "detected_ingredients": "No reliable ingredients detected",
+      "extraction_status": "no_section"
+    },
+    "status": "no_section"
+  },
+  "ingredients_and_additives": {
+    "additive_count": 0,
+    "allergen_terms": "",
+    "detected_additive_categories": "",
+    "detected_e_numbers": "",
+    "detected_ingredients": "No reliable ingredients detected",
+    "extraction_status": "no_section"
+  },
+  "message": "Analysis completed.",
+  "nutrition": {
+    "carbohydrates_g": null,
+    "energy_kcal": 54.0,
+    "energy_kj": 1967.0,
+    "extraction_confidence": 0.5,
+    "extraction_coverage": "5/10",
+    "extraction_status": "success",
+    "fat_g": 18.0,
+    "fiber_g": null,
+    "protein_g": 10.0,
+    "salt_g": 0.38,
+    "salt_g_estimated": null,
+    "salt_is_estimated": false,
+    "saturated_fat_g": null,
+    "sodium_mg": null,
+    "sugars_g": null
+  },
+  "ocr": {
+    "cleaned_text": "analyse t 5.a0r ann saor analyse teseur sa0r knear pour 7 bece pour 100g pour 100 g pour 1 bescalt poue 1 2 moyenne poor 700g pour 100g moyenne (11,5g) (311.50 (115g) 115 1967kj 228kj sel 0.38g 6% 0.05g 5 energie 23% 3% 467 kal 54 kcal vitamine e 8.5mg 71% 0.98 mg matiéres grasses 18g 26% 2.1g 3% vitamine 81 0.39mg 35% 0.04mg dont acides vitamine pp 3.7mg 23% 0.43 mg 2.0g 10% 0.2g gras saturés 15 25% 749 vitamine 86 64g 3% 0.38mg 27% 0.04 mg glucdes dont sucres 179 19% 209 2% vitamine 89 58.3pg 29% 6.7pg 4,69 0.5g fibres alimentaires magnésium 144 mg 38% 16.6mg proteines 10g 20% 12g 2%",
+    "confidence": 0.9118410718852076,
+    "confidence_percentage": 91.2,
+    "error": null,
+    "preprocessing_method": "standard",
+    "status": "success",
+    "text": "ANALYSE\nT\n5.A0R\nann\nSAOR\nANALYSE\nTeseur\nSA0R**\n knear\npour 7 bece\npour 100g\npour 100 g\npour 1 bescalt\npoue 1 2\nMOYENNE\npoor 700g\npour 100g\nMOYENNE\n(11,5g)\n(311.50\n(115g)\n115\n1967kJ\n228kJ\nSel\n0.38g\n6%\n0.05g\n5\nEnergie\n23%\n3%\n467 kal\n54 kcal\nVitamine E\n8.5mg\n71%\n0.98 mg\nMatiéres grasses\n18g\n26%\n2.1g\n3%\nVitamine 81\n0.39mg\n35%\n0.04mg\ndont Acides\nVitamine PP\n3.7mg\n23%\n0.43 mg\n2.0g\n10%\n0.2g\ngras saturés\n15\n25%\n749\nVitamine 86\n64g\n3%\n0.38mg\n27%\n0.04 mg\nGlucdes\ndont Sucres\n179\n19%\n209\n2%\nVitamine 89\n58.3pg\n29%\n6.7pg\n4,69\n0.5g\nFibres alimentaires\nMagnésium\n144 mg\n38%\n16.6mg\nProteines\n10g\n20%\n12g\n2%",
+    "total_regions": 87
+  },
+  "prediction": {
+    "confidence": 0.4791,
+    "confidence_level": "Low",
+    "confidence_percentage": 47.91,
+    "feature_coverage": 0.588,
+    "grade": "A",
+    "label_type": "pseudo_label_rule_based",
+    "probabilities": {
+      "A": 0.4791,
+      "B": 0.2789,
+      "C": 0.1898,
+      "D": 0.0422,
+      "F": 0.01
+    },
+    "status": "completed"
+  },
+  "prediction_warnings": [
+    "Prediction confidence is low because the available training data is limited. Treat this ML result as indicative only and rely on the rule-based grade for a deterministic assessment.",
+    "This model was trained with rule-generated (pseudo) labels, so the prediction approximates the project's own grading rules rather than an external ground truth."
+  ],
+  "product": {
+    "barcode": null,
+    "image": "e5ed3efb73_3175680011480_nutrition.jpg",
+    "saved_as": "5fa4c31c3b_e5ed3efb73_3175680011480_nutrition.jpg"
+  },
+  "status": "success",
+  "success": true,
+  "warnings": [
+    "Prediction confidence is low because the available training data is limited. Treat this ML result as indicative only and rely on the rule-based grade for a deterministic assessment.",
+    "This model was trained with rule-generated (pseudo) labels, so the prediction approximates the project's own grading rules rather than an external ground truth.",
+    "No reliable ingredient list was detected on this label."
+  ]
+}

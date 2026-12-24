@@ -1,0 +1,100 @@
+INFO: Could not find files for the given pattern(s).
+F:\FoodLabelAnalysisProject\venv\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-LCNet_x1_0_doc_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\jeeva\.paddlex\official_models\PP-LCNet_x1_0_doc_ori`.[0m
+[32mCreating model: ('UVDoc', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\jeeva\.paddlex\official_models\UVDoc`.[0m
+[32mCreating model: ('PP-LCNet_x1_0_textline_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\jeeva\.paddlex\official_models\PP-LCNet_x1_0_textline_ori`.[0m
+[32mCreating model: ('PP-OCRv6_medium_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\jeeva\.paddlex\official_models\PP-OCRv6_medium_det`.[0m
+[32mCreating model: ('PP-OCRv6_medium_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\jeeva\.paddlex\official_models\PP-OCRv6_medium_rec`.[0m
+2026-10-23 11:55:18 | INFO     | src.ocr.ocr_engine | PaddleOCR initialized successfully.
+2026-10-23 11:55:18 | INFO     | __main__ | Starting FoodSense AI web app at http://127.0.0.1:5081 (debug=False)
+ * Serving Flask app 'app'
+ * Debug mode: off
+2026-10-23 11:55:18 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5081
+2026-10-23 11:55:18 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-10-23 11:55:18 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:18] "GET /health HTTP/1.1" 200 -
+2026-10-23 11:55:18 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:18] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:18 | INFO     | app.routes.analysis_routes | Analyzing upload '2134014420_3229820100234_nutrition.jpg' (19272 bytes)
+2026-10-23 11:55:19 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:19] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:23 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:23] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:23 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:23] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:53] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:54 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:54] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:55 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:55] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:55:56 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:55:56] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:03 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:03] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:03 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:03] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:10 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:10] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:10 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:10] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:25 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:25] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:25 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:25] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:25 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:25] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:25 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:25] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:25 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:25] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:25 | INFO     | src.ocr.ocr_engine | OCR 2134014420_3229820100234_nutrition.jpg: 1 pass(es) in 66.28s (standard)
+2026-10-23 11:56:25 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:25] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:25 | INFO     | src.ml.predict_grade | FoodGradePredictor loaded model=Random Forest artifact=food_grade_model.joblib (17 features, classes=['A', 'B', 'C', 'D', 'F'])
+2026-10-23 11:56:25 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:25] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:56:26 | INFO     | app.routes.analysis_routes | Analyzed 2134014420_3229820100234_nutrition.jpg in 67.6s | ocr=66.4s (1 pass(es), 18 regions, conf 0.99, standard) | clean=0.00s | ingredients=0.01s | nutrition=0.02s | grading=0.00s | ml=1.06s | nutrition=success 9/10 | ingredients=fallback_scan | rule=D | ml_grade=D (completed) | warnings=1
+2026-10-23 11:56:26 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:26] "POST /api/analyze-image HTTP/1.1" 200 -
+2026-10-23 11:56:26 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:26] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:26 | INFO     | app.routes.analysis_routes | Analyzing upload '17c1f6b3eb_3245550078964_nutrition.jpg' (21071 bytes)
+2026-10-23 11:56:30 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:30] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:30 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:30] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:51 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:51] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:51 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:51] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:51 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:51] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:51 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:51] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:51 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:51] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:51 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:51] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:51 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:51] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:52 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:52] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:53 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:53] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:55 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:55] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:57 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:57] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:58 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:58] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:56:59 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:56:59] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:01 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:01] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:02 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:02] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:03 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:03] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:10 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:10] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:10 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:10] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:17 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:17] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:17 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:17] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:23 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:23] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:23 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:23] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:29 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:29] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:29 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:29] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:36 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:36] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:36 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:36] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:42 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:42] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:42 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:42] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:49 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:49] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:49 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:49] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:57 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:57] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:57 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:57] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:57:57 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:57:57] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:58:07 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:07] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:58:07 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:07] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:58:07 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:07] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:58:12 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:12] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:58:12 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:12] "GET /api/analyze-image/status?request_id=livemissing0000001 HTTP/1.1" 200 -
+2026-10-23 11:58:12 | INFO     | src.ocr.ocr_engine | OCR 17c1f6b3eb_3245550078964_nutrition.jpg: 1 pass(es) in 106.16s (standard)
+2026-10-23 11:58:12 | INFO     | app.routes.analysis_routes | Analyzed 17c1f6b3eb_3245550078964_nutrition.jpg in 106.3s | ocr=106.2s (1 pass(es), 57 regions, conf 0.89, standard) | clean=0.00s | ingredients=0.01s | nutrition=0.04s | grading=0.00s | ml=0.00s | nutrition=partial 1/10 | ingredients=no_section | rule=C | ml_grade=None (insufficient_data) | warnings=3
+2026-10-23 11:58:12 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:12] "POST /api/analyze-image HTTP/1.1" 200 -
+2026-10-23 11:58:12 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:12] "GET /api/analyze-image/status?request_id=livsuccess00000001 HTTP/1.1" 200 -
+2026-10-23 11:58:12 | INFO     | werkzeug | 127.0.0.1 - - [23/Oct/2026 11:58:12] "[33mGET /api/analyze-image/status?request_id=doesnotexist0000 HTTP/1.1[0m" 404 -
